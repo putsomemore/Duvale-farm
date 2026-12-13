@@ -1,0 +1,8 @@
+# Review screenshots (large, regenerated whenever needed)
+temporary screenshots/
+
+# macOS
+.DS_Store
+
+# Node
+node_modules/

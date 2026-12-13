@@ -1,0 +1,1668 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barn Accommodation in Devon (Tiverton) | Orchard Barn at Duvale Priory</title>
+<meta name="description" content="Stay at Orchard Barn in Devon near Tiverton. Luxury self-catering barn with sauna, BBQ &amp; catering options. Ideal for family holidays and group stays.">
+<link rel="icon" href="brand%20assets/cropped-Duvale-Priory-Favicon-32x32.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Young+Serif&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        stone: { DEFAULT: '#ECEEE8', 50: '#F6F7F3', 100: '#ECEEE8', 200: '#DCDFD5', 300: '#C4C8BB' },
+        slate: { DEFAULT: '#26322B', 700: '#2F3D34', 800: '#26322B', 900: '#1B241F' },
+        gold: { DEFAULT: '#BFB485', soft: '#D9D2B0', deep: '#7D7445' },
+        ink: '#23261F',
+        moss: '#5E6B57'
+      },
+      fontFamily: {
+        display: ['"Young Serif"', 'Georgia', 'serif'],
+        sans: ['Poppins', 'system-ui', 'sans-serif']
+      }
+    }
+  }
+}
+</script>
+<style>
+  :root {
+    --spring: cubic-bezier(.22, 1.2, .36, 1);
+    --ease-out: cubic-bezier(.16, 1, .3, 1);
+    --s1: 8px; --s2: 16px; --s3: 24px; --s4: 40px; --s5: 64px; --s6: 104px;
+    --shadow-lift: 0 1px 2px rgba(38,50,43,.06), 0 6px 16px -4px rgba(38,50,43,.10), 0 24px 48px -16px rgba(125,116,69,.16);
+    --shadow-float: 0 2px 4px rgba(27,36,31,.08), 0 16px 40px -8px rgba(27,36,31,.28), 0 40px 80px -24px rgba(125,116,69,.25);
+  }
+  [hidden] { display: none !important; }
+  html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+  body { font-family: Poppins, system-ui, sans-serif; line-height: 1.7; color: #23261F; background: #ECEEE8; -webkit-font-smoothing: antialiased; }
+  h1, h2, h3, .display { font-family: "Young Serif", Georgia, serif; font-weight: 400; letter-spacing: -0.03em; line-height: 1.08; }
+  .measure { max-width: 64ch; }
+  .section { padding-block: var(--s5); }
+  @media (min-width: 768px) { .section { padding-block: var(--s6); } }
+
+  /* Grain */
+  .grain::before { content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 1; opacity: .16; mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+  .slate-band { background:
+      radial-gradient(120% 80% at 10% 0%, rgba(191,180,133,.16), transparent 60%),
+      radial-gradient(90% 70% at 100% 100%, rgba(94,107,87,.45), transparent 65%),
+      #26322B; }
+
+  /* Photo treatment: tint (multiply) + bottom gradient */
+  .photo { position: relative; overflow: hidden; isolation: isolate; }
+  .photo > img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .photo::after { content: ""; position: absolute; inset: 0; pointer-events: none; mix-blend-mode: multiply; background: linear-gradient(180deg, rgba(191,180,133,.10), rgba(94,107,87,.18)); }
+  .photo .shade { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(to top, rgba(0,0,0,.6), rgba(0,0,0,0) 45%); z-index: 1; }
+
+  /* Hero */
+  .hero-img { animation: kenburns 22s var(--ease-out) both; transform-origin: 60% 40%; }
+  @keyframes kenburns { from { transform: scale(1.12); } to { transform: scale(1); } }
+  .hero-in > * { opacity: 0; transform: translateY(18px); animation: rise .9s var(--ease-out) forwards; }
+  .hero-in > *:nth-child(2) { animation-delay: .12s; } .hero-in > *:nth-child(3) { animation-delay: .24s; } .hero-in > *:nth-child(4) { animation-delay: .36s; }
+  @keyframes rise { to { opacity: 1; transform: none; } }
+
+  /* Buttons */
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; border-radius: 999px; padding: 14px 26px; font-weight: 500; font-size: 15px; line-height: 1;
+         transition: transform .35s var(--spring), opacity .2s ease; will-change: transform; cursor: pointer; }
+  .btn:hover { transform: translateY(-2px); }
+  .btn:active { transform: translateY(0) scale(.97); }
+  .btn:focus-visible, .focusable:focus-visible { outline: 2px solid #BFB485; outline-offset: 3px; }
+  .btn-gold { background: #BFB485; color: #1B241F; box-shadow: 0 1px 0 rgba(255,255,255,.35) inset, 0 10px 24px -10px rgba(125,116,69,.7); }
+  .btn-gold:hover { background: #CBC195; }
+  .btn-ghost { color: #fff; box-shadow: inset 0 0 0 1px rgba(255,255,255,.45); }
+  .btn-ghost:hover { background: rgba(255,255,255,.1); }
+  .btn-slate { background: #26322B; color: #F6F7F3; box-shadow: 0 10px 24px -12px rgba(27,36,31,.8); }
+  .btn-slate:hover { background: #2F3D34; }
+  .btn-line { color: #26322B; box-shadow: inset 0 0 0 1px #C4C8BB; }
+  .btn-line:hover { background: #F6F7F3; }
+
+  /* Header */
+  #hdr { transition: background-color .4s ease, box-shadow .4s ease; }
+  #hdr.solid { background: rgba(38,50,43,.94); backdrop-filter: blur(10px); box-shadow: 0 10px 30px -16px rgba(0,0,0,.5); }
+  .navlink { position: relative; color: rgba(255,255,255,.86); padding: 6px 2px; transition: color .2s ease; border-radius: 4px; }
+  .navlink::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: #BFB485; transform: scaleX(0); transform-origin: left; transition: transform .45s var(--ease-out); }
+  .navlink:hover { color: #fff; } .navlink:hover::after { transform: scaleX(1); }
+  .navlink:active { opacity: .7; }
+  .navlink:focus-visible { outline: 2px solid #BFB485; outline-offset: 4px; }
+
+  /* ===== Walk through: scroll stage =====
+     Default (no JS / reduced motion): a plain list of stills with captions.
+     .walk.is-live (set by JS): tall segment, sticky stage, sheets rise over each other. */
+  .walk { padding-block: var(--s5); }
+  .walk-grid { display: grid; gap: var(--s4); }
+  .walk-sheets { display: grid; gap: var(--s3); }
+  .walk-sheet { border-radius: 18px; aspect-ratio: 4 / 3; box-shadow: var(--shadow-float); }
+  .walk-sheet > img { position: absolute; inset: 0; }
+  .walk-still-cap { position: absolute; z-index: 2; left: 20px; right: 20px; bottom: 16px; font-size: 14px; line-height: 1.5; color: rgba(255,255,255,.9); }
+  .walk-still-cap b { display: block; font-family: "Young Serif", Georgia, serif; font-weight: 400; font-size: 22px; letter-spacing: -0.02em; color: #fff; }
+  .walk-sheet::before { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(to top, rgba(0,0,0,.6), rgba(0,0,0,0) 50%); }
+  .walk-dim { position: absolute; inset: 0; z-index: 3; background: #1B241F; opacity: 0; pointer-events: none; }
+  .walk-index { position: relative; z-index: 2; order: -1; }
+  .walk-list, .walk-caps, .walk-foot .walk-dots, .walk-rail, .walk-tip { display: none; }
+  .walk-foot { margin-top: var(--s3); }
+  @media (min-width: 768px) { .walk:not(.is-live) .walk-sheets { grid-template-columns: 1fr 1fr; } }
+  .walk-index .btn-gold:focus-visible { outline-color: #fff; }
+
+  /* Rolling label on hover (transform only) */
+  .roll { display: inline-block; overflow: hidden; position: relative; line-height: 1.2; vertical-align: middle; }
+  .roll > span, .roll::after { display: block; transition: transform .5s var(--spring); }
+  .roll::after { content: attr(data-text); position: absolute; left: 0; top: 100%; }
+  .walk-cta:hover .roll > span, .walk-cta:hover .roll::after, .walk-cta:focus-visible .roll > span, .walk-cta:focus-visible .roll::after { transform: translateY(-100%); }
+
+  .walk.is-live { padding-block: 0; height: calc(100svh + (var(--n, 6) - 1) * 80svh); }
+  .walk.is-live .walk-stage { position: sticky; top: 0; height: 100svh; overflow: hidden; display: flex; align-items: stretch; }
+  .walk.is-live .walk-grid { width: 100%; padding-top: 92px; padding-bottom: 20px; grid-template-rows: minmax(0, 1fr) auto; gap: var(--s3); }
+  .walk.is-live .walk-index { order: 0; display: flex; flex-direction: column; }
+  .walk.is-live .walk-pane { position: relative; min-height: 0; border-radius: 18px; overflow: hidden; box-shadow: var(--shadow-float); transform-origin: 50% 0; will-change: transform; background: #1B241F; }
+  .walk.is-live .walk-sheets { position: absolute; inset: 0; display: block; }
+  .walk.is-live .walk-sheet { position: absolute; inset: 0; aspect-ratio: auto; border-radius: 0; box-shadow: 0 -18px 40px -12px rgba(0,0,0,.45); will-change: transform; transform: translate3d(0,100%,0); }
+  .walk.is-live .walk-sheet[data-i="0"] { transform: none; }
+  .walk.is-live .walk-sheet > img { will-change: transform; transform-origin: 50% 50%; }
+  .walk.is-live .walk-sheet::before { background: linear-gradient(to top, rgba(0,0,0,.35), rgba(0,0,0,0) 35%); }
+  .walk.is-live .walk-still-cap { display: none; }
+  .walk.is-live .walk-caps { display: grid; margin-top: var(--s2); }
+  .walk-cap { grid-area: 1 / 1; font-size: 15px; line-height: 1.6; color: rgba(255,255,255,.8); max-width: 44ch; opacity: 0; transform: translate3d(0,10px,0); transition: opacity .45s ease, transform .6s var(--ease-out); }
+  .walk-cap.is-on { opacity: 1; transform: none; }
+  .walk-cap-name { display: block; font-family: "Young Serif", Georgia, serif; font-size: 26px; letter-spacing: -0.02em; line-height: 1.15; color: #fff; margin-bottom: 6px; }
+  .walk.is-live .walk-foot { display: flex; align-items: center; justify-content: space-between; gap: var(--s2); margin-top: var(--s2); }
+  .walk.is-live .walk-foot .walk-dots { display: flex; gap: 6px; }
+  .walk-dots i { width: 6px; height: 6px; border-radius: 99px; background: #fff; opacity: .3; transition: opacity .3s ease, transform .4s var(--spring); }
+  .walk-dots i.on { opacity: 1; transform: scale(1.35); background: #BFB485; }
+  .walk.is-live .walk-index h2 { font-size: 22px; }
+
+  @media (min-width: 1024px) {
+    .walk.is-live .walk-grid { grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); grid-template-rows: none; gap: var(--s5); padding-top: 104px; padding-bottom: 40px; }
+    .walk.is-live .walk-index { justify-content: center; padding-left: var(--s3); }
+    .walk.is-live .walk-index h2 { font-size: 40px; }
+    .walk.is-live .walk-tip { display: block; }
+    .walk.is-live .walk-list { display: block; }
+    .walk.is-live .walk-cap-name { display: none; }
+    .walk.is-live .walk-foot .walk-dots { display: none; }
+    .walk.is-live .walk-foot { justify-content: flex-start; margin-top: var(--s4); }
+    .walk-listwrap { position: relative; }
+    .walk.is-live .walk-rail { display: block; position: absolute; left: calc(-1 * var(--s3)); top: 10px; bottom: 10px; width: 1px; background: rgba(255,255,255,.16); }
+    .walk-rail i { position: absolute; inset: 0; background: #BFB485; transform-origin: top; transform: scaleY(0); }
+  }
+  .walk-item { display: flex; align-items: baseline; gap: 14px; width: 100%; text-align: left; padding: 7px 0; border-radius: 6px; cursor: pointer; color: #fff;
+               opacity: .38; transition: opacity .35s ease, transform .5s var(--spring); }
+  .walk-item:hover { opacity: .75; transform: translateX(4px); }
+  .walk-item:active { transform: translateX(2px) scale(.98); }
+  .walk-item:focus-visible { outline: 2px solid #BFB485; outline-offset: 4px; opacity: .85; }
+  .walk-item[aria-current="step"] { opacity: 1; transform: translateX(6px); }
+  .walk-n { font-size: 13px; color: #D9D2B0; width: 16px; flex: none; font-variant-numeric: tabular-nums; }
+  .walk-name { font-family: "Young Serif", Georgia, serif; font-size: 28px; letter-spacing: -0.02em; line-height: 1.15; }
+  @media (min-width: 1280px) { .walk-name { font-size: 32px; } }
+  @media (min-width: 640px) and (max-width: 1023px) { .walk.is-live .walk-index h2 { font-size: 28px; } }
+
+  /* Reveal (only the explorer section uses this, deliberately) */
+  .reveal { opacity: 0; transform: translateY(24px); transition: opacity .9s var(--ease-out), transform .9s var(--ease-out); }
+  .reveal.in { opacity: 1; transform: none; }
+
+  /* ===== Barn explorer ===== */
+  .barn { position: relative; }
+  .roof { height: 64px; background: linear-gradient(180deg, #3A4A40, #26322B); clip-path: polygon(3% 100%, 14% 0, 86% 0, 97% 100%); position: relative; }
+  .roof::after { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(90deg, rgba(255,255,255,.05) 0 2px, transparent 2px 26px); }
+  .bays { display: grid; grid-template-columns: repeat(var(--bays, 5), minmax(0, 1fr)); background: #6E6450; padding: 6px; gap: 6px; border-radius: 0 0 6px 6px;
+          background-image: radial-gradient(rgba(0,0,0,.18) 1px, transparent 1.5px), radial-gradient(rgba(255,255,255,.07) 1px, transparent 1.5px);
+          background-size: 9px 9px, 13px 13px; }
+  .bay { position: relative; background: #F6F7F3; border-radius: 3px; padding: 12px 8px 10px; text-align: left; cursor: pointer; display: flex; flex-direction: column; gap: 8px;
+         transition: transform .4s var(--spring), opacity .3s ease; }
+  .bay::before { content: ""; position: absolute; inset: 0; border-radius: 3px; box-shadow: inset 0 0 0 2px #BFB485; opacity: 0; transition: opacity .3s ease; }
+  .bay:hover { transform: translateY(-3px); }
+  .bay:active { transform: translateY(0) scale(.98); }
+  .bay:focus-visible { outline: 3px solid #BFB485; outline-offset: 2px; }
+  .bay[aria-selected="true"] { background: #fff; }
+  .bay[aria-selected="true"]::before { opacity: 1; }
+  .bay[aria-selected="false"] { background: #E3E6DD; }
+  .bay[aria-selected="false"]:hover { background: #EEF0EA; }
+  .bay[aria-selected="false"] .room-cell:not(.bunk) { background: #D3D7CB; }
+  .room-cell { display: flex; flex-wrap: wrap; gap: 3px; padding: 6px; background: #ECEEE8; border-radius: 3px; min-height: 30px; align-items: center; }
+  .room-cell.bunk { background: transparent; box-shadow: inset 0 0 0 1px dashed; outline: 1px dashed #BFB485; outline-offset: -1px; opacity: .55; transition: opacity .3s ease, background-color .3s ease; }
+  .room-cell.bunk.on { opacity: 1; background: #F3EFDD; }
+  .bed { display: block; height: 14px; border-radius: 2px; background: #26322B; position: relative; transform-origin: bottom; }
+  .bed::after { content: ""; position: absolute; top: 2px; left: 2px; right: 2px; height: 3px; border-radius: 1px; background: #BFB485; }
+  .bed.d { width: 18px; } .bed.s { width: 10px; } .bed.b { width: 10px; background: #7D7445; }
+  .stair-glyph { width: 22px; height: 22px; }
+  .detail-panel { transition: opacity .35s ease, transform .5s var(--spring); }
+  .detail-panel.swap { opacity: 0; transform: translateY(8px); }
+  .room-card { background: #fff; border-radius: 14px; box-shadow: var(--shadow-lift); }
+
+  /* Toggle */
+  .switch { width: 48px; height: 28px; border-radius: 999px; background: #C4C8BB; position: relative; transition: background-color .3s ease; flex: none; }
+  .switch::after { content: ""; position: absolute; top: 3px; left: 3px; width: 22px; height: 22px; border-radius: 50%; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,.2); transition: transform .45s var(--spring); }
+  [aria-checked="true"] .switch { background: #7D7445; }
+  [aria-checked="true"] .switch::after { transform: translateX(20px); }
+  .toggle-btn:focus-visible { outline: 2px solid #BFB485; outline-offset: 4px; border-radius: 999px; }
+  .toggle-btn:hover .switch { background: #B3B8A8; } [aria-checked="true"].toggle-btn:hover .switch { background: #6D653B; }
+  .toggle-btn:active .switch::after { transform: scale(.9); } [aria-checked="true"].toggle-btn:active .switch::after { transform: translateX(20px) scale(.9); }
+
+  /* Gallery */
+  .chip { padding: 9px 18px; border-radius: 999px; font-size: 14px; color: #26322B; box-shadow: inset 0 0 0 1px #C4C8BB; transition: background-color .25s ease, color .25s ease, transform .35s var(--spring); }
+  .chip:hover { background: #F6F7F3; transform: translateY(-1px); }
+  .chip:active { transform: scale(.96); }
+  .chip:focus-visible { outline: 2px solid #7D7445; outline-offset: 3px; }
+  .chip[aria-pressed="true"] { background: #26322B; color: #F6F7F3; box-shadow: none; }
+  .masonry { columns: 2; column-gap: 10px; }
+  @media (min-width: 768px) { .masonry { columns: 3; column-gap: 14px; } }
+  @media (min-width: 1200px) { .masonry { columns: 4; } }
+  .g-item { break-inside: avoid; margin-bottom: 10px; display: block; width: 100%; border-radius: 10px; cursor: zoom-in; }
+  @media (min-width: 768px) { .g-item { margin-bottom: 14px; } }
+  .g-item img { transition: transform .9s var(--ease-out); height: auto; }
+  .g-item:hover img { transform: scale(1.04); }
+  .g-item:active img { transform: scale(1.01); }
+  .g-item:focus-visible { outline: 3px solid #7D7445; outline-offset: 3px; }
+  .g-item[hidden] { display: none; }
+  .g-item .shade { opacity: .55; }
+
+  #lightbox { opacity: 0; pointer-events: none; transition: opacity .3s ease; }
+  #lightbox.open { opacity: 1; pointer-events: auto; }
+  #lb-img { transition: opacity .25s ease, transform .5s var(--spring); }
+  #lb-img.out { opacity: 0; transform: scale(.98); }
+  .lb-btn { width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; color: #fff; background: rgba(255,255,255,.08); box-shadow: inset 0 0 0 1px rgba(255,255,255,.22); transition: transform .35s var(--spring), background-color .2s ease; }
+  .lb-btn:hover { background: rgba(255,255,255,.18); transform: scale(1.06); }
+  .lb-btn:active { transform: scale(.94); }
+  .lb-btn:focus-visible { outline: 2px solid #BFB485; outline-offset: 3px; }
+
+  /* Estimator */
+  .seg { display: grid; grid-template-columns: repeat(3, 1fr); background: rgba(255,255,255,.06); border-radius: 14px; padding: 5px; gap: 4px; position: relative; }
+  .seg-thumb { position: absolute; top: 5px; bottom: 5px; left: 5px; width: calc((100% - 18px) / 3); background: #BFB485; border-radius: 10px; transition: transform .55s var(--spring); box-shadow: 0 8px 20px -10px rgba(0,0,0,.6); }
+  .seg button { position: relative; z-index: 1; padding: 12px 6px; border-radius: 10px; font-size: 14px; color: rgba(246,247,243,.8); transition: color .25s ease, transform .3s var(--spring); line-height: 1.3; }
+  .seg button:hover { color: #fff; }
+  .seg button:active { transform: scale(.97); }
+  .seg button:focus-visible { outline: 2px solid #F6F7F3; outline-offset: 2px; }
+  .seg button[aria-checked="true"] { color: #1B241F; font-weight: 500; }
+  input[type=range] { -webkit-appearance: none; appearance: none; width: 100%; height: 6px; border-radius: 99px; background: linear-gradient(90deg, #BFB485 var(--p, 50%), rgba(255,255,255,.18) var(--p, 50%)); }
+  input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 24px; height: 24px; border-radius: 50%; background: #F6F7F3; box-shadow: 0 0 0 5px rgba(191,180,133,.35), 0 4px 10px rgba(0,0,0,.4); cursor: grab; transition: transform .3s var(--spring); }
+  input[type=range]::-webkit-slider-thumb:hover { transform: scale(1.12); }
+  input[type=range]:active::-webkit-slider-thumb { transform: scale(.95); cursor: grabbing; }
+  input[type=range]::-moz-range-thumb { width: 24px; height: 24px; border: 0; border-radius: 50%; background: #F6F7F3; box-shadow: 0 0 0 5px rgba(191,180,133,.35); }
+  input[type=range]:focus-visible { outline: 2px solid #BFB485; outline-offset: 8px; }
+  .price-num { display: inline-block; transition: transform .5s var(--spring), opacity .25s ease; }
+  .price-num.bump { transform: translateY(-6px); opacity: .4; }
+
+  /* FAQ */
+  .faq-item { border-top: 1px solid #C4C8BB; }
+  .faq-item:last-child { border-bottom: 1px solid #C4C8BB; }
+  .faq-q { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 24px 0; text-align: left; transition: color .2s ease; border-radius: 4px; }
+  .faq-q:hover { color: #7D7445; }
+  .faq-q:active { opacity: .75; }
+  .faq-q:focus-visible { outline: 2px solid #7D7445; outline-offset: 4px; }
+  .faq-icon { width: 36px; height: 36px; flex: none; border-radius: 50%; box-shadow: inset 0 0 0 1px #C4C8BB; display: grid; place-items: center; transition: transform .5s var(--spring), background-color .25s ease; }
+  .faq-q[aria-expanded="true"] .faq-icon { transform: rotate(45deg); background: #26322B; color: #F6F7F3; box-shadow: none; }
+  .faq-a { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .5s var(--ease-out); }
+  .faq-a > div { overflow: hidden; }
+  .faq-a > div > p { opacity: 0; transform: translateY(-6px); transition: opacity .35s ease, transform .5s var(--ease-out); }
+  .faq-q[aria-expanded="true"] + .faq-a { grid-template-rows: 1fr; }
+  .faq-q[aria-expanded="true"] + .faq-a > div > p { opacity: 1; transform: none; }
+
+  /* Clickable photo sets */
+  .set-open { cursor: zoom-in; display: block; position: relative; }
+  .set-open.photo > img { transition: transform .9s var(--ease-out); }
+  .set-open.photo:hover > img { transform: scale(1.04); }
+  .set-open.photo:active > img { transform: scale(1.01); }
+  .set-open:focus-visible { outline: 3px solid #7D7445; outline-offset: 3px; }
+  .set-hint { display: inline-block; margin-left: 10px; padding: 2px 10px; border-radius: 99px; font-size: 12px; background: rgba(255,255,255,.18); backdrop-filter: blur(6px);
+              opacity: 0; transform: translateX(-6px); transition: opacity .3s ease, transform .5s var(--spring); }
+  .set-open:hover .set-hint, .set-open:focus-visible .set-hint { opacity: 1; transform: none; }
+  @media (hover: none) { .set-hint { opacity: 1; transform: none; } }
+  .fac-row { display: flex; gap: 16px; width: 100%; padding: 20px 8px 20px 0; text-align: left; cursor: pointer; align-items: center; border-radius: 6px; transition: transform .4s var(--spring); }
+  .fac-row:hover { transform: translateX(4px); }
+  .fac-row:active { transform: translateX(2px) scale(.99); }
+  .fac-row:focus-visible { outline: 2px solid #7D7445; outline-offset: 2px; }
+  .fac-thumb { width: 56px; height: 42px; border-radius: 6px; flex: none; background-size: cover; background-position: center; opacity: 0; transform: scale(.85);
+               transition: opacity .3s ease, transform .5s var(--spring); box-shadow: 0 6px 14px -6px rgba(38,50,43,.5); }
+  .fac-row:hover .fac-thumb, .fac-row:focus-visible .fac-thumb { opacity: 1; transform: none; }
+  @media (hover: none) { .fac-thumb { opacity: 1; transform: none; } }
+
+  /* Room planner */
+  .room-cell { position: relative; transition: background-color .3s ease, box-shadow .3s ease; }
+  .room-cell.named { background: #E9E1BE !important; }
+  .room-cell.hl { box-shadow: 0 0 0 2px #7D7445; }
+  .room-name { width: 100%; border-radius: 10px; padding: 10px 12px; font-size: 14px; background: #F6F7F3; box-shadow: inset 0 0 0 1px #DCDFD5; transition: box-shadow .2s ease, background-color .2s ease; }
+  .room-name::placeholder { color: #8A9182; }
+  .room-name:hover { box-shadow: inset 0 0 0 1px #C4C8BB; }
+  .room-name:focus { outline: none; background: #fff; box-shadow: inset 0 0 0 2px #BFB485; }
+  .room-card.is-named { box-shadow: inset 0 0 0 2px #E9E1BE, var(--shadow-lift); }
+  .room-card { transition: transform .45s var(--spring); }
+  .room-card:hover { transform: translateY(-2px); }
+  .plan-meter { width: 120px; height: 6px; border-radius: 99px; background: rgba(255,255,255,.15); overflow: hidden; }
+  .plan-meter > span { display: block; height: 100%; width: 100%; background: #BFB485; transform-origin: left; transform: scaleX(0); transition: transform .6s var(--spring); }
+  .btn:disabled { opacity: .4; cursor: not-allowed; transform: none; }
+
+  /* Enquiry builder */
+  .date-in { width: 100%; height: 48px; border-radius: 12px; padding: 0 14px; color-scheme: dark; background: rgba(255,255,255,.06); color: #F6F7F3; font-size: 15px;
+             box-shadow: inset 0 0 0 1px rgba(255,255,255,.18); transition: box-shadow .2s ease, background-color .2s ease; }
+  .date-in:hover { background: rgba(255,255,255,.1); }
+  .date-in:focus { outline: none; box-shadow: inset 0 0 0 2px #BFB485; }
+  .occ { padding: 8px 14px; border-radius: 99px; font-size: 13px; color: rgba(246,247,243,.85); box-shadow: inset 0 0 0 1px rgba(255,255,255,.2); transition: background-color .25s ease, color .25s ease, transform .35s var(--spring); }
+  .occ:hover { background: rgba(255,255,255,.08); }
+  .occ:active { transform: scale(.95); }
+  .occ:focus-visible { outline: 2px solid #BFB485; outline-offset: 2px; }
+  .occ[aria-pressed="true"] { background: #F6F7F3; color: #1B241F; box-shadow: none; }
+  #leave.set { color: #F6F7F3; }
+
+  /* Hero slideshow */
+  #slides .slide { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 1.4s ease; }
+  #slides .slide.is-active { opacity: 1; }
+  #slides .slide.zoom { animation: kenburns 9s var(--ease-out) both; }
+  .hthumb { position: relative; width: 56px; height: 40px; border-radius: 8px; overflow: hidden; opacity: .6; box-shadow: 0 0 0 1px rgba(255,255,255,.35);
+            transition: opacity .3s ease, transform .4s var(--spring); }
+  .hthumb img { width: 100%; height: 100%; object-fit: cover; }
+  .hthumb i { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: #BFB485; transform: scaleX(0); transform-origin: left; }
+  .hthumb[aria-current="true"] { opacity: 1; box-shadow: 0 0 0 2px #BFB485; }
+  .hthumb[aria-current="true"] i { animation: thumbfill var(--slide-ms, 6000ms) linear forwards; }
+  .hero-ctrl.paused .hthumb i { animation: none; transform: scaleX(0); }
+  .hthumb:hover { opacity: .9; transform: translateY(-2px); }
+  .hthumb:active { transform: scale(.95); }
+  .hthumb:focus-visible { outline: 2px solid #BFB485; outline-offset: 3px; }
+  @keyframes thumbfill { to { transform: scaleX(1); } }
+  @media (max-width: 639px) { .hthumb { width: 40px; height: 30px; } }
+
+  /* Panorama */
+  .pano-wrap { position: relative; overflow: hidden; isolation: isolate; height: 300px; }
+  @media (min-width: 768px) { .pano-wrap { height: 560px; } }
+  .pano { height: 100%; overflow-x: auto; overflow-y: hidden; cursor: grab; scrollbar-width: none; overscroll-behavior-x: contain; }
+  .pano::-webkit-scrollbar { display: none; }
+  .pano.dragging { cursor: grabbing; }
+  .pano:focus-visible { outline: 3px solid #7D7445; outline-offset: -3px; }
+  .pano img { height: 100%; width: auto; min-width: 130%; max-width: none; object-fit: cover; display: block; user-select: none; -webkit-user-drag: none; }
+  .pano-wrap::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(to top, rgba(0,0,0,.55), transparent 40%); }
+  .pano-fade { position: absolute; top: 0; bottom: 0; width: 80px; pointer-events: none; z-index: 2; transition: opacity .3s ease; }
+  .pano-fade-l { left: 0; background: linear-gradient(90deg, rgba(0,0,0,.35), transparent); }
+  .pano-fade-r { right: 0; background: linear-gradient(-90deg, rgba(0,0,0,.35), transparent); }
+  .pano-hint { position: absolute; z-index: 3; left: 50%; top: 50%; transform: translate(-50%, -50%); display: inline-flex; align-items: center; gap: 8px; pointer-events: none;
+               padding: 10px 18px; border-radius: 99px; color: #fff; font-size: 14px; white-space: nowrap; background: rgba(27,36,31,.55); backdrop-filter: blur(8px); transition: opacity .5s ease, transform .6s var(--spring); }
+  .pano-hint.gone { opacity: 0; transform: translate(-50%, -40%); }
+  .pano-bar { position: absolute; z-index: 3; right: 24px; bottom: 22px; width: 90px; height: 3px; border-radius: 99px; background: rgba(255,255,255,.3); overflow: hidden; }
+  .pano-bar span { display: block; height: 100%; width: 30%; border-radius: 99px; background: #fff; }
+
+  /* Map */
+  .map-frame { background: #DCDFD5; isolation: isolate; z-index: 0; }
+  .leaflet-container { font-family: Poppins, system-ui, sans-serif; }
+  .leaflet-popup-content-wrapper { border-radius: 12px; box-shadow: var(--shadow-float); }
+  .leaflet-popup-content { margin: 12px 16px; font-size: 13px; line-height: 1.5; }
+  .leaflet-popup-content b { font-family: "Young Serif", Georgia, serif; font-weight: 400; font-size: 16px; display: block; margin-bottom: 2px; color: #26322B; }
+  .leaflet-control-zoom a { transition: background-color .2s ease; }
+  .leaflet-control-zoom a:focus-visible { outline: 2px solid #7D7445; outline-offset: 1px; }
+  .barn-pin { width: 44px; height: 44px; display: grid; place-items: center; }
+  .barn-pin span { width: 36px; height: 36px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: #26322B; box-shadow: 0 0 0 3px #BFB485, 0 10px 20px -6px rgba(0,0,0,.5); display: grid; place-items: center; }
+  .barn-pin svg { transform: rotate(45deg); }
+  .barn-pin::after { content: ""; position: absolute; width: 44px; height: 44px; border-radius: 50%; background: rgba(191,180,133,.45); animation: pinpulse 2.4s ease-out infinite; z-index: -1; }
+  @keyframes pinpulse { from { transform: scale(.6); opacity: 1; } to { transform: scale(2.2); opacity: 0; } }
+  .place-pin { width: 14px; height: 14px; border-radius: 50%; background: #7D7445; box-shadow: 0 0 0 3px #fff, 0 4px 10px rgba(0,0,0,.3); }
+  .place-label { background: rgba(246,247,243,.95); border: 0; border-radius: 99px; padding: 3px 10px; font-size: 12px; color: #26322B; box-shadow: 0 4px 12px -4px rgba(38,50,43,.35); }
+  .place-label::before { display: none; }
+  .map-hint { position: absolute; z-index: 500; left: 50%; bottom: 14px; transform: translateX(-50%); padding: 6px 14px; border-radius: 99px; font-size: 12px; color: #fff; background: rgba(27,36,31,.7); pointer-events: none; transition: opacity .4s ease; white-space: nowrap; }
+  .map-hint.gone { opacity: 0; }
+  @media (hover: none) { .map-hint { display: none; } }
+
+  /* Mobile menu */
+  .menu-btn { width: 46px; height: 46px; border-radius: 50%; display: grid; place-content: center; gap: 6px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.35); transition: background-color .2s ease, transform .35s var(--spring); }
+  .menu-btn span { display: block; width: 18px; height: 1.6px; background: #fff; border-radius: 2px; }
+  .menu-btn:hover { background: rgba(255,255,255,.1); }
+  .menu-btn:active { transform: scale(.94); }
+  .menu-btn:focus-visible { outline: 2px solid #BFB485; outline-offset: 3px; }
+  #mnav { transform: translateX(100%); transition: transform .55s var(--spring); visibility: hidden; }
+  #mnav.open { transform: none; visibility: visible; }
+  #mnav-scrim { opacity: 0; pointer-events: none; transition: opacity .35s ease; }
+  #mnav-scrim.open { opacity: 1; pointer-events: auto; }
+  .mlink { display: block; padding: 12px 0; font-family: "Young Serif", Georgia, serif; font-size: 30px; letter-spacing: -0.02em; color: rgba(246,247,243,.9); border-bottom: 1px solid rgba(255,255,255,.08);
+           transition: color .2s ease, transform .4s var(--spring); }
+  .mlink:hover { color: #D9D2B0; transform: translateX(4px); }
+  .mlink:active { opacity: .7; }
+  .mlink:focus-visible { outline: 2px solid #BFB485; outline-offset: 2px; border-radius: 4px; }
+  .mlink[aria-current="true"] { color: #D9D2B0; }
+  #mnav.open li { animation: rise .6s var(--ease-out) both; }
+  #mnav.open li:nth-child(2) { animation-delay: .04s; } #mnav.open li:nth-child(3) { animation-delay: .08s; } #mnav.open li:nth-child(4) { animation-delay: .12s; }
+  #mnav.open li:nth-child(5) { animation-delay: .16s; } #mnav.open li:nth-child(6) { animation-delay: .2s; } #mnav.open li:nth-child(7) { animation-delay: .24s; }
+
+  /* Way back to the homepage */
+  .navhome { display: inline-flex; align-items: center; gap: 6px; padding-right: 22px; margin-right: -8px; border-right: 1px solid rgba(255,255,255,.2); border-radius: 0; }
+  .navhome::after { right: 22px; }
+  .mhome { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 10px; padding: 8px 14px 8px 10px; border-radius: 99px; font-size: 14px; color: #D9D2B0;
+           box-shadow: inset 0 0 0 1px rgba(217,210,176,.35); transition: background-color .2s ease, transform .35s var(--spring); }
+  .mhome:hover { background: rgba(255,255,255,.08); transform: translateX(-3px); }
+  .mhome:active { transform: scale(.97); }
+  .mhome:focus-visible { outline: 2px solid #BFB485; outline-offset: 3px; }
+  .flink { color: rgba(246,247,243,.8); border-radius: 3px; transition: color .2s ease; }
+  .flink:hover { color: #D9D2B0; } .flink:active { opacity: .7; } .flink:focus-visible { outline: 2px solid #BFB485; outline-offset: 2px; }
+
+  /* Active section in the desktop nav */
+  .navlink[aria-current="true"] { color: #fff; }
+  .navlink[aria-current="true"]::after { transform: scaleX(1); }
+
+  /* Sticky bar */
+  #sticky { transform: translateY(140%); transition: transform .6s var(--spring); }
+  #sticky.show { transform: none; }
+
+  .ilink { color: #7D7445; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; transition: color .2s ease; border-radius: 2px; }
+  .ilink:hover { color: #26322B; } .ilink:active { opacity: .7; } .ilink:focus-visible { outline: 2px solid #7D7445; outline-offset: 2px; }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: .001ms !important; animation-delay: 0s !important; transition-duration: .001ms !important; }
+    html { scroll-behavior: auto; }
+    .reveal { opacity: 1; transform: none; }
+  }
+</style>
+</head>
+<body>
+
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:bg-white focus:px-4 focus:py-2 focus:rounded-lg">Skip to content</a>
+
+<!-- ============ HEADER ============ -->
+<header id="hdr" class="fixed inset-x-0 top-0 z-50">
+  <div class="mx-auto max-w-7xl px-5 md:px-10 h-[76px] flex items-center justify-between gap-6">
+    <a href="index.html" class="focusable rounded flex items-center" aria-label="Duvale Priory homepage">
+      <img src="brand%20assets/Duvale-Priory-Logo-White.png" alt="Duvale Priory" class="h-10 md:h-11 w-auto">
+    </a>
+    <nav aria-label="Page sections" class="hidden lg:flex items-center gap-8 text-[14px]">
+      <a class="navlink navhome" href="index.html"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 11l9-7 9 7v9H3z M9 20v-6h6v6"/></svg>Home</a>
+      <a class="navlink" href="#barn">The barn</a>
+      <a class="navlink" href="#bedrooms">Bedrooms</a>
+      <a class="navlink" href="#gallery">Gallery</a>
+      <a class="navlink" href="#prices">Prices</a>
+      <a class="navlink" href="#area">The area</a>
+      <a class="navlink" href="#faq">Questions</a>
+      <a class="navlink" href="#contact">Contact</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="tel:07790837317" class="hidden md:inline-flex navlink text-[14px]">07790 837317</a>
+      <a href="#prices" class="btn btn-gold !py-3 !px-5 text-[14px]">Enquire</a>
+      <button type="button" id="menu-btn" class="menu-btn lg:hidden" aria-expanded="false" aria-controls="mnav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile menu -->
+<div id="mnav-scrim" class="fixed inset-0 z-[55] bg-black/40 lg:hidden" aria-hidden="true"></div>
+<div id="mnav" class="fixed inset-y-0 right-0 z-[56] w-[min(88vw,380px)] slate-band grain text-stone-50 lg:hidden flex flex-col" role="dialog" aria-modal="true" aria-label="Menu" aria-hidden="true">
+  <div class="relative z-10 flex items-center justify-between px-6 h-[76px]">
+    <img src="brand%20assets/Duvale-Priory-Logo-White.png" alt="" class="h-10 w-auto">
+    <button type="button" id="menu-close" class="lb-btn !w-11 !h-11" aria-label="Close menu"><svg width="16" height="16" viewBox="0 0 18 18"><path d="M3 3l12 12M15 3L3 15" stroke="currentColor" stroke-width="1.6"/></svg></button>
+  </div>
+  <nav aria-label="Page sections" class="relative z-10 flex-1 px-6 pt-6">
+    <a class="mhome" href="index.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>Back to the homepage</a>
+    <ul class="flex flex-col">
+      <li><a class="mlink" href="#barn">The barn</a></li>
+      <li><a class="mlink" href="#bedrooms">Bedrooms</a></li>
+      <li><a class="mlink" href="#gallery">Gallery</a></li>
+      <li><a class="mlink" href="#prices">Prices</a></li>
+      <li><a class="mlink" href="#area">The area</a></li>
+      <li><a class="mlink" href="#faq">Questions</a></li>
+      <li><a class="mlink" href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="relative z-10 p-6 grid grid-cols-2 gap-3 border-t border-white/10">
+    <a href="tel:07790837317" class="btn btn-ghost">Call</a>
+    <a href="#prices" class="btn btn-gold mlink-cta">Enquire</a>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section id="top" class="relative min-h-[100svh] flex items-end overflow-hidden bg-slate-900 grain">
+  <div class="absolute inset-0 photo" id="slides" aria-roledescription="carousel" aria-label="Photos of Orchard Barn">
+    <img class="slide hero-img is-active" src="brand%20assets/orchard/image00006.jpg" alt="Orchard Barn beyond the lawn, with the breeze house and patio in front" fetchpriority="high">
+    <img class="slide" src="brand%20assets/orchard/thumb/image00004-3.jpeg" data-src="brand%20assets/orchard/image00004-3.jpeg" alt="The patio sofas at dusk, with the breeze house and BBQ hut lit up behind">
+    <img class="slide" src="brand%20assets/orchard/thumb/image00001-3.jpg" data-src="brand%20assets/orchard/image00001-3.jpg" alt="The long lounge with fairy lights along the beams">
+    <img class="slide" src="brand%20assets/orchard/thumb/3-3.jpg" data-src="brand%20assets/orchard/3-3.jpg" alt="The log-fired sauna lit up at night">
+  </div>
+  <div class="absolute inset-0" style="background:
+      linear-gradient(to top, rgba(0,0,0,.72) 0%, rgba(0,0,0,.25) 45%, rgba(0,0,0,.35) 100%),
+      radial-gradient(80% 60% at 15% 90%, rgba(38,50,43,.75), transparent 70%);"></div>
+
+  <div class="relative z-10 mx-auto max-w-7xl w-full px-5 md:px-10 pb-14 md:pb-24 pt-40">
+    <div class="hero-in max-w-3xl">
+      <p class="inline-flex items-center gap-2 rounded-full bg-white/10 backdrop-blur px-4 py-1.5 text-[13px] text-white/90 shadow-[inset_0_0_0_1px_rgba(255,255,255,.25)]">
+        <span class="h-2 w-2 rounded-full bg-gold"></span> Now open for 2027 bookings
+      </p>
+      <h1 class="mt-6 text-white text-[56px] sm:text-[84px] lg:text-[120px]">Orchard Barn</h1>
+      <p class="mt-5 text-white/85 text-lg md:text-xl max-w-xl" style="line-height:1.6">
+        A barn conversion near Tiverton that sleeps up to 29 people in 10 bedrooms, with a breeze house, a log-fired sauna and a hot tub to rent.
+      </p>
+      <div class="mt-9 flex flex-wrap gap-3">
+        <a href="#prices" class="btn btn-gold">Check prices and enquire</a>
+        <a href="#bedrooms" class="btn btn-ghost">Explore the bedrooms</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-ctrl absolute z-20 right-5 md:right-10 top-[92px] sm:top-auto sm:bottom-6 md:bottom-10 flex items-center gap-2" role="group" aria-label="Choose a photo">
+    <button type="button" class="hthumb" aria-current="true" data-i="0" aria-label="Show photo: the barn and lawn"><img src="brand%20assets/orchard/thumb/image00006.jpg" alt=""><i></i></button>
+    <button type="button" class="hthumb" aria-current="false" data-i="1" aria-label="Show photo: the patio at dusk"><img src="brand%20assets/orchard/thumb/image00004-3.jpeg" alt=""><i></i></button>
+    <button type="button" class="hthumb" aria-current="false" data-i="2" aria-label="Show photo: the lounges"><img src="brand%20assets/orchard/thumb/image00001-3.jpg" alt=""><i></i></button>
+    <button type="button" class="hthumb" aria-current="false" data-i="3" aria-label="Show photo: the sauna at night"><img src="brand%20assets/orchard/thumb/3-3.jpg" alt=""><i></i></button>
+    <button type="button" id="hero-pause" class="lb-btn !w-10 !h-10 ml-1" aria-label="Pause slideshow">
+      <svg class="ico-pause" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1v10M9 1v10" stroke="currentColor" stroke-width="2"/></svg>
+      <svg class="ico-play hidden" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1l8 5-8 5z" fill="currentColor"/></svg>
+    </button>
+  </div>
+</section>
+
+<!-- ============ FACTS STRIP ============ -->
+<section aria-label="At a glance" class="relative z-10 -mt-px bg-stone-50 border-b border-stone-200">
+  <dl class="mx-auto max-w-7xl px-5 md:px-10 grid grid-cols-2 md:grid-cols-4">
+    <div class="py-7 md:py-9 md:pr-6 border-b md:border-b-0 border-r border-stone-200">
+      <dt class="text-[13px] text-moss">Sleeps</dt>
+      <dd class="display text-4xl md:text-5xl text-slate mt-1">29 <span class="block sm:inline text-[14px] sm:text-base font-sans text-moss tracking-normal">in 10 bedrooms</span></dd>
+    </div>
+    <div class="py-7 md:py-9 pl-5 md:px-6 border-b md:border-b-0 md:border-r border-stone-200">
+      <dt class="text-[13px] text-moss">Bedrooms</dt>
+      <dd class="display text-4xl md:text-5xl text-slate mt-1">10 <span class="block sm:inline text-[14px] sm:text-base font-sans text-moss tracking-normal">over 3 staircases</span></dd>
+    </div>
+    <div class="py-7 md:py-9 md:px-6 border-r border-stone-200">
+      <dt class="text-[13px] text-moss">Lounges</dt>
+      <dd class="display text-4xl md:text-5xl text-slate mt-1">3 <span class="block sm:inline text-[14px] sm:text-base font-sans text-moss tracking-normal">one after another</span></dd>
+    </div>
+    <div class="py-7 md:py-9 pl-5 md:pl-6">
+      <dt class="text-[13px] text-moss">Breaks from</dt>
+      <dd class="display text-4xl md:text-5xl text-slate mt-1">£3,400 <span class="block sm:inline text-[14px] sm:text-base font-sans text-moss tracking-normal">for two nights</span></dd>
+    </div>
+  </dl>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="barn" class="section">
+  <div class="mx-auto max-w-7xl px-5 md:px-10 grid lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+    <div class="lg:col-span-6 lg:sticky lg:top-28">
+      <h2 class="text-[40px] md:text-[56px] text-slate">A spacious and comfortable barn stay</h2>
+      <p class="mt-6 text-[17px] measure">
+        Orchard Barn can sleep up to 29 people in 10 bedrooms. The house has an open-plan space with the kitchen area and dining, space for everyone, then leading on to three consecutive lounges. Orchard Barn also has a downstairs bedroom suitable for a disabled person(s) if needed.
+      </p>
+      <p class="mt-5 text-[17px] measure text-ink/80">
+        Orchard Barn is a beautifully presented self-contained accommodation that blends traditional character with modern comfort. Designed with space in mind, it offers generous living areas where guests can gather, dine, and relax without feeling crowded.
+      </p>
+      <div class="mt-8 rounded-2xl bg-white p-6 flex gap-4 items-start" style="box-shadow: var(--shadow-lift)">
+        <svg class="w-7 h-7 flex-none text-gold-deep mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 11h16M5 11a7 7 0 0 0 14 0M9 3c0 1.5 1 1.5 1 3M13 3c0 1.5 1 1.5 1 3M3 21h18"/></svg>
+        <p class="text-[15px]">A choice of hot meals can be dropped off at your property. <a class="ilink" href="#contact">Ask us when you enquire.</a></p>
+      </div>
+    </div>
+
+    <div class="lg:col-span-6 grid grid-cols-6 gap-3 md:gap-4">
+      <button type="button" data-set="lounges" aria-label="See photos: three lounges, one after another" class="set-open text-left col-span-6 photo rounded-2xl aspect-[4/3]" style="box-shadow: var(--shadow-lift)">
+        <img src="brand%20assets/orchard/1600/image00001-3.jpg" alt="The long lounge with fairy lights along the beams" loading="lazy">
+        <span class="shade"></span>
+        <span class="absolute z-10 left-5 bottom-4 text-white text-[14px]">Three lounges, one after another<span class="set-hint" aria-hidden="true">View photos</span></span>
+      </button>
+      <button type="button" data-set="kitchen" aria-label="See photos: the kitchen" class="set-open text-left col-span-3 photo rounded-2xl aspect-square">
+        <img src="brand%20assets/orchard/thumb/image00002-1.jpg" alt="Kitchen with a range cooker under the beams" loading="lazy"><span class="shade"></span>
+        <span class="absolute z-10 left-4 bottom-3 text-white text-[13px]">The kitchen<span class="set-hint" aria-hidden="true">View photos</span></span>
+      </button>
+      <button type="button" data-set="breeze" aria-label="See photos: the breeze house" class="set-open text-left col-span-3 photo rounded-2xl aspect-square">
+        <img src="brand%20assets/orchard/thumb/2-3.jpg" alt="The breeze house beside the patio" loading="lazy"><span class="shade"></span>
+        <span class="absolute z-10 left-4 bottom-3 text-white text-[13px]">The breeze house<span class="set-hint" aria-hidden="true">View photos</span></span>
+      </button>
+      <button type="button" data-set="garden" aria-label="See photos: the garden at dusk" class="set-open text-left col-span-6 photo rounded-2xl aspect-[16/9]">
+        <img src="brand%20assets/orchard/thumb/image00004-3.jpeg" srcset="brand%20assets/orchard/thumb/image00004-3.jpeg 800w, brand%20assets/orchard/1600/image00004-3.jpeg 1600w" sizes="(min-width:1024px) 570px, 100vw" alt="The patio at dusk, with the breeze house and BBQ hut lit up" loading="lazy"><span class="shade"></span>
+        <span class="absolute z-10 left-5 bottom-4 text-white text-[14px]">The garden at dusk<span class="set-hint" aria-hidden="true">View photos</span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Facilities -->
+  <div class="mx-auto max-w-7xl px-5 md:px-10 mt-20 md:mt-28">
+    <div class="grid lg:grid-cols-12 gap-10">
+      <div class="lg:col-span-4">
+        <h3 class="text-[30px] md:text-[36px] text-slate">What's in the barn</h3>
+        <p class="mt-4 text-[15px] text-ink/75 measure">Orchard Barn is fully equipped for self-catered stays, and catering can be arranged if you would rather not cook.</p>
+        <p class="mt-4 text-[14px] text-gold-deep">Select any room to see photos of it.</p>
+      </div>
+      <ul class="lg:col-span-8 grid sm:grid-cols-2 gap-x-10">
+        <li class="border-t border-stone-300"><button type="button" class="fac-row set-open" data-set="bedrooms"><span class="text-gold-deep display text-2xl w-10 flex-none">10</span><span class="flex-1"><span class="block font-medium">Bedrooms</span><span class="block text-[14px] text-ink/70">Over three staircases, including a downstairs bedroom suitable for a disabled person</span></span><span class="fac-thumb" aria-hidden="true"></span><span class="sr-only">, see photos</span></button></li>
+        <li class="border-t border-stone-300"><button type="button" class="fac-row set-open" data-set="lounges"><span class="text-gold-deep display text-2xl w-10 flex-none">3</span><span class="flex-1"><span class="block font-medium">Lounges</span><span class="block text-[14px] text-ink/70">Three consecutive lounges, leading on from the open-plan kitchen and dining space</span></span><span class="fac-thumb" aria-hidden="true"></span><span class="sr-only">, see photos</span></button></li>
+        <li class="border-t border-stone-300"><button type="button" class="fac-row set-open" data-set="kitchen"><span class="text-gold-deep display text-2xl w-10 flex-none">1</span><span class="flex-1"><span class="block font-medium">Open-plan kitchen and dining</span><span class="block text-[14px] text-ink/70">Space for everyone to eat together</span></span><span class="fac-thumb" aria-hidden="true"></span><span class="sr-only">, see photos</span></button></li>
+        <li class="border-t border-stone-300"><button type="button" class="fac-row set-open" data-set="sauna"><span class="text-gold-deep display text-2xl w-10 flex-none">1</span><span class="flex-1"><span class="block font-medium">Breeze house and log-fired sauna</span><span class="block text-[14px] text-ink/70">The sauna is available with prior arrangement; ask when you book</span></span><span class="fac-thumb" aria-hidden="true"></span><span class="sr-only">, see photos</span></button></li>
+        <li class="border-t border-stone-300"><button type="button" class="fac-row set-open" data-set="hottub"><span class="text-gold-deep display text-2xl w-10 flex-none">1</span><span class="flex-1"><span class="block font-medium">Hot tub</span><span class="block text-[14px] text-ink/70">A 4-person hot tub is available to rent with this property</span></span><span class="fac-thumb" aria-hidden="true"></span><span class="sr-only">, see photos</span></button></li>
+        <li class="border-t border-stone-300"><button type="button" class="fac-row set-open" data-set="garden"><span class="text-gold-deep display text-2xl w-10 flex-none">1</span><span class="flex-1"><span class="block font-medium">Garden, BBQ hut and climbing frame</span><span class="block text-[14px] text-ink/70">A covered BBQ area, a children's climbing frame, and a pool table in the garden shed from 1 April to 1 October</span></span><span class="fac-thumb" aria-hidden="true"></span><span class="sr-only">, see photos</span></button></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WALK THROUGH (scroll stage) ============ -->
+<section id="walk" class="walk slate-band grain relative text-white" aria-labelledby="walk-h" style="--n:6">
+  <div class="walk-stage">
+    <div class="walk-grid mx-auto max-w-7xl px-5 md:px-10">
+      <div class="walk-pane" id="walk-pane">
+        <ol class="walk-sheets" role="list">
+          <li class="walk-sheet photo" data-i="0"><img src="brand%20assets/orchard/1600/image00006.jpg" alt="Orchard Barn beyond the lawn" loading="lazy" decoding="async"><span class="walk-dim"></span>
+            <p class="walk-still-cap"><b>The barn</b> Orchard Barn sleeps up to 29 people in 10 bedrooms, in the countryside near Tiverton.</p></li>
+          <li class="walk-sheet photo" data-i="1"><img src="brand%20assets/orchard/1600/image00001-3.jpg" alt="The long lounge with fairy lights" loading="lazy" decoding="async"><span class="walk-dim"></span>
+            <p class="walk-still-cap"><b>The lounges</b> The open-plan kitchen and dining space leads on to three consecutive lounges.</p></li>
+          <li class="walk-sheet photo" data-i="2"><img src="brand%20assets/orchard/1600/image00002-1.jpg" alt="Kitchen with a range cooker" loading="lazy" decoding="async"><span class="walk-dim"></span>
+            <p class="walk-still-cap"><b>The kitchen</b> An open-plan kitchen and dining area, with space for everyone.</p></li>
+          <li class="walk-sheet photo" data-i="3"><img src="brand%20assets/orchard/1600/5c1578f7-5303-4870-b0f1-f7f0e9fa038b_orig.jpg" alt="Double bedroom with an iron bedstead" loading="lazy" decoding="async"><span class="walk-dim"></span>
+            <p class="walk-still-cap"><b>The bedrooms</b> 10 bedrooms over three staircases, with a downstairs bedroom suitable for a disabled person.</p></li>
+          <li class="walk-sheet photo" data-i="4"><img src="brand%20assets/orchard/1600/image00001-5.jpeg" alt="Inside the breeze house" loading="lazy" decoding="async"><span class="walk-dim"></span>
+            <p class="walk-still-cap"><b>The breeze house</b> A breeze house in the garden, beside the patio and the covered BBQ area.</p></li>
+          <li class="walk-sheet photo" data-i="5"><img src="brand%20assets/orchard/1600/3-3.jpg" alt="The log-fired sauna lit up at night" loading="lazy" decoding="async"><span class="walk-dim"></span>
+            <p class="walk-still-cap"><b>The sauna</b> A log-fired sauna, available with prior arrangement. Ask when you book.</p></li>
+        </ol>
+      </div>
+
+      <div class="walk-index">
+        <h2 id="walk-h" class="text-[30px] md:text-[40px] text-white">A walk through the barn</h2>
+        <p class="walk-tip text-[14px] text-white/65 mt-2">Keep scrolling to move room to room, or pick one.</p>
+
+        <div class="walk-listwrap mt-6">
+        <div class="walk-rail" aria-hidden="true"><i id="walk-fill"></i></div>
+        <ol class="walk-list" role="list" aria-label="Rooms">
+          <li><button type="button" class="walk-item" data-i="0" aria-current="step"><span class="walk-n">1</span><span class="walk-name">The barn</span></button></li>
+          <li><button type="button" class="walk-item" data-i="1"><span class="walk-n">2</span><span class="walk-name">The lounges</span></button></li>
+          <li><button type="button" class="walk-item" data-i="2"><span class="walk-n">3</span><span class="walk-name">The kitchen</span></button></li>
+          <li><button type="button" class="walk-item" data-i="3"><span class="walk-n">4</span><span class="walk-name">The bedrooms</span></button></li>
+          <li><button type="button" class="walk-item" data-i="4"><span class="walk-n">5</span><span class="walk-name">The breeze house</span></button></li>
+          <li><button type="button" class="walk-item" data-i="5"><span class="walk-n">6</span><span class="walk-name">The sauna</span></button></li>
+        </ol>
+        </div>
+
+        <div class="walk-caps" aria-live="polite">
+          <p class="walk-cap is-on" data-i="0"><span class="walk-cap-name">The barn</span>Orchard Barn sleeps up to 29 people in 10 bedrooms, in the countryside near Tiverton.</p>
+          <p class="walk-cap" data-i="1" aria-hidden="true"><span class="walk-cap-name">The lounges</span>The open-plan kitchen and dining space leads on to three consecutive lounges.</p>
+          <p class="walk-cap" data-i="2" aria-hidden="true"><span class="walk-cap-name">The kitchen</span>An open-plan kitchen and dining area, with space for everyone.</p>
+          <p class="walk-cap" data-i="3" aria-hidden="true"><span class="walk-cap-name">The bedrooms</span>10 bedrooms over three staircases, with a downstairs bedroom suitable for a disabled person.</p>
+          <p class="walk-cap" data-i="4" aria-hidden="true"><span class="walk-cap-name">The breeze house</span>A breeze house in the garden, beside the patio and the covered BBQ area.</p>
+          <p class="walk-cap" data-i="5" aria-hidden="true"><span class="walk-cap-name">The sauna</span>A log-fired sauna, available with prior arrangement. Ask when you book.</p>
+        </div>
+
+        <div class="walk-foot">
+          <div class="walk-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <a href="#bedrooms" class="btn btn-gold walk-cta"><span class="roll" data-text="Explore the bedrooms"><span>Explore the bedrooms</span></span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BEDROOM EXPLORER ============ -->
+<section id="bedrooms" class="section bg-stone-50 border-y border-stone-200">
+  <div class="mx-auto max-w-7xl px-5 md:px-10">
+    <div class="grid lg:grid-cols-12 gap-8 items-end">
+      <div class="lg:col-span-7">
+        <h2 class="text-[40px] md:text-[56px] text-slate">Three staircases, ten bedrooms</h2>
+        <p class="mt-5 text-[17px] measure">Orchard Barn has three separate staircases running through the property. Pick one to see who sleeps where, so you can plan rooms around families and friends.</p>
+      </div>
+      <div class="lg:col-span-5 lg:justify-self-end">
+        <div class="rounded-2xl bg-white p-5 flex items-center gap-6" style="box-shadow: var(--shadow-lift)">
+          <div>
+            <p class="text-[13px] text-moss">Total capacity</p>
+            <p class="display text-slate text-5xl leading-none mt-1 whitespace-nowrap"><span id="cap-guests">29</span> <span class="text-lg font-sans tracking-normal text-moss">guests</span></p>
+            <p class="text-[14px] text-moss mt-1"><span id="cap-rooms">10</span> bedrooms over three staircases</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Orchard Barn cross-section -->
+    <div class="barn mt-12 reveal" id="barn-x">
+      <div class="roof" aria-hidden="true"></div>
+      <div class="bays" role="tablist" aria-label="Staircases">
+        <!-- filled by JS -->
+      </div>
+      <div class="flex flex-wrap gap-x-6 gap-y-2 mt-4 text-[13px] text-moss" aria-hidden="true">
+        <span class="inline-flex items-center gap-2"><span class="bed d"></span> Double bed</span>
+        <span class="inline-flex items-center gap-2"><span class="bed s"></span> Single bed</span>
+        <span class="inline-flex items-center gap-2"><span class="inline-block w-[18px] h-[14px] rounded-sm bg-[#E9E1BE]"></span> Named in your room plan</span>
+      </div>
+    </div>
+
+    <!-- Detail panel -->
+    <div id="stair-panel" class="detail-panel mt-10" role="tabpanel"></div>
+
+    <!-- Shared plan banner -->
+    <div id="shared-banner" class="mt-8 rounded-2xl bg-gold-soft/60 p-5 flex flex-col md:flex-row md:items-center gap-4" role="status" hidden>
+      <p class="flex-1 text-[15px]"><span class="font-medium">Someone shared a room plan with you.</span> <span id="shared-detail"></span></p>
+      <div class="flex gap-2">
+        <button type="button" id="shared-use" class="btn btn-slate !py-3 !px-5 text-[14px]">Use their plan</button>
+        <button type="button" id="shared-keep" class="btn btn-line !py-3 !px-5 text-[14px]">Keep mine</button>
+      </div>
+    </div>
+
+    <!-- Room plan summary -->
+    <div id="plan-bar" class="mt-8 rounded-2xl bg-slate text-stone-50 p-5 md:p-6 flex flex-col md:flex-row md:items-center gap-4 md:gap-8" style="box-shadow: var(--shadow-float)">
+      <div class="flex-1">
+        <p class="display text-[22px]">Plan who sleeps where</p>
+        <p class="text-[14px] text-stone-50/70 mt-1" id="plan-status">Type a name into any bedroom to start a room plan. It's saved on this device.</p>
+      </div>
+      <div class="flex items-center gap-4">
+        <div class="plan-meter" aria-hidden="true"><span id="plan-fill"></span></div>
+        <p class="text-[14px] tabular-nums whitespace-nowrap"><span id="plan-count" class="display text-[22px] text-gold-soft">0</span> of <span id="plan-total">10</span> rooms</p>
+      </div>
+      <div class="flex flex-wrap gap-2">
+        <button type="button" id="plan-share" class="btn btn-gold !py-3 !px-5 text-[14px]" disabled>Share plan link</button>
+        <button type="button" id="plan-copy" class="btn btn-ghost !py-3 !px-5 text-[14px]" disabled>Copy as text</button>
+        <button type="button" id="plan-clear" class="btn btn-ghost !py-3 !px-5 text-[14px]" disabled>Clear</button>
+      </div>
+      <p id="plan-live" class="sr-only" aria-live="polite"></p>
+    </div>
+
+    <div class="mt-14 grid md:grid-cols-2 gap-6 text-[14px] text-ink/75">
+      <p class="measure">Family and couples bookings only. No groups accepted under the age of 33.</p>
+      <p class="measure">No pets are accepted in Orchard Barn.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section id="gallery" class="section">
+  <div class="mx-auto max-w-7xl px-5 md:px-10">
+    <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6">
+      <h2 class="text-[40px] md:text-[56px] text-slate">Look around</h2>
+      <div class="flex flex-wrap gap-2" role="group" aria-label="Filter photos" id="filters">
+        <button class="chip" aria-pressed="true" data-f="all">All</button>
+        <button class="chip" aria-pressed="false" data-f="outside">Outside</button>
+        <button class="chip" aria-pressed="false" data-f="living">Lounges and kitchen</button>
+        <button class="chip" aria-pressed="false" data-f="bedroom">Bedrooms</button>
+        <button class="chip" aria-pressed="false" data-f="bathroom">Bathrooms</button>
+        <button class="chip" aria-pressed="false" data-f="garden">Breeze house, sauna and BBQ</button>
+      </div>
+    </div>
+    <div class="masonry mt-10" id="grid"><!-- filled by JS --></div>
+    <div class="mt-8 flex flex-wrap items-center gap-5">
+      <button id="g-more" type="button" class="btn btn-line">Show all photos</button>
+      <p class="text-[13px] text-moss" id="g-count"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRICES / ESTIMATOR ============ -->
+<section id="prices" class="section relative slate-band grain text-stone-50 overflow-hidden">
+  <div class="relative z-10 mx-auto max-w-7xl px-5 md:px-10 grid lg:grid-cols-12 gap-12 items-center">
+    <div class="lg:col-span-5">
+      <h2 class="text-[40px] md:text-[56px]">Book your stay at Orchard Barn</h2>
+      <p class="mt-5 text-[17px] text-stone-50/80 measure">Week prices start at £4,750. Weekend breaks of two nights start at £3,400, and three nights start from £3,800.</p>
+      <p class="mt-5 text-[14px] text-stone-50/60 measure">A 4-person hot tub is available to rent with this property, and a wood-fired sauna is available with prior arrangement. Do enquire at the time of your booking.</p>
+    </div>
+
+    <div class="lg:col-span-7">
+      <div class="rounded-3xl p-6 md:p-9 bg-white/[.06] backdrop-blur-sm" style="box-shadow: inset 0 0 0 1px rgba(255,255,255,.12), var(--shadow-float)">
+        <p class="text-[14px] text-stone-50/70" id="seg-label">Length of stay</p>
+        <div class="seg mt-3" role="radiogroup" aria-labelledby="seg-label" id="seg">
+          <span class="seg-thumb" aria-hidden="true"></span>
+          <button type="button" role="radio" aria-checked="false" data-price="3400" data-nights="2" data-name="Two-night break">2 nights</button>
+          <button type="button" role="radio" aria-checked="true" data-price="3800" data-nights="3" data-name="Three-night break">3 nights</button>
+          <button type="button" role="radio" aria-checked="false" data-price="4750" data-nights="7" data-name="Week">Full week</button>
+        </div>
+
+        <div class="mt-8 flex items-center justify-between gap-4">
+          <label for="guests" class="text-[14px] text-stone-50/70">How many of you?</label>
+          <output id="guests-out" for="guests" class="display text-2xl">20 guests</output>
+        </div>
+        <input id="guests" type="range" min="6" max="29" value="20" class="mt-4" aria-describedby="bunk-note">
+        <p id="bunk-note" class="mt-3 text-[13px] text-stone-50/55 min-h-[20px]"></p>
+
+        <div class="mt-6 grid sm:grid-cols-2 gap-5">
+          <div>
+            <label for="arrive" class="text-[14px] text-stone-50/70">Arriving</label>
+            <input id="arrive" type="date" class="date-in mt-2">
+          </div>
+          <div>
+            <p class="text-[14px] text-stone-50/70">Leaving</p>
+            <p id="leave" class="mt-2 display text-[20px] leading-[48px] text-stone-50/50">Pick an arrival date</p>
+          </div>
+        </div>
+
+        <fieldset class="mt-6">
+          <legend class="text-[14px] text-stone-50/70">What's the occasion?</legend>
+          <div class="mt-3 flex flex-wrap gap-2" id="occasions">
+            <button type="button" class="occ" aria-pressed="false">Family holiday</button>
+            <button type="button" class="occ" aria-pressed="false">Milestone birthday</button>
+            <button type="button" class="occ" aria-pressed="false">Weekend break</button>
+            <button type="button" class="occ" aria-pressed="false">Countryside break</button>
+            <button type="button" class="occ" aria-pressed="false">Get-together</button>
+          </div>
+        </fieldset>
+
+        <div class="mt-8 grid sm:grid-cols-2 gap-6 pt-7 border-t border-white/10">
+          <div>
+            <p class="text-[13px] text-stone-50/60">Whole barn, from</p>
+            <p class="display text-5xl md:text-6xl mt-1 text-gold-soft"><span class="price-num" id="price">£3,800</span></p>
+          </div>
+          <div>
+            <p class="text-[13px] text-stone-50/60">Roughly per person</p>
+            <p class="display text-5xl md:text-6xl mt-1"><span class="price-num" id="pp">£150</span></p>
+          </div>
+        </div>
+        <p class="mt-3 text-[12px] text-stone-50/50">A guide based on starting prices. We'll confirm the exact price for your dates.</p>
+        <p id="mail-summary" class="mt-6 text-[13px] text-stone-50/70"></p>
+
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a id="enquire-mail" class="btn btn-gold" href="mailto:info@duvalepriory.co.uk">Email us about these dates</a>
+          <a class="btn btn-ghost" href="tel:07790837317">Call 07790 837317</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STORY / LOCATION ============ -->
+<section id="area" class="section">
+  <div class="mx-auto max-w-7xl px-5 md:px-10">
+    <figure class="pano-wrap rounded-3xl" style="box-shadow: var(--shadow-lift)">
+      <div id="pano" class="pano" tabindex="0" role="region" aria-label="Panoramic photo of the courtyard. Drag, swipe or use the arrow keys to look around.">
+        <img src="brand%20assets/panorama.jpeg" alt="Panoramic view of the stone barns and courtyard beneath a wooded hillside" loading="lazy" draggable="false">
+      </div>
+      <span class="pano-fade pano-fade-l" aria-hidden="true"></span><span class="pano-fade pano-fade-r" aria-hidden="true"></span>
+      <span id="pano-hint" class="pano-hint" aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M8 12H3m0 0 3-3m-3 3 3 3M16 12h5m0 0-3-3m3 3-3 3"/></svg>
+        Drag to look around
+      </span>
+      <figcaption class="absolute z-10 left-5 md:left-8 bottom-4 md:bottom-6 text-white text-[14px] pointer-events-none">Duvale Barton Priory, Bampton, near Tiverton</figcaption>
+      <div class="pano-bar" aria-hidden="true"><span id="pano-pos"></span></div>
+    </figure>
+
+    <div class="mt-14 md:mt-20 grid lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+      <div class="lg:col-span-5">
+        <article>
+        <h2 class="text-[28px] md:text-[32px] text-slate">A year-round Devon retreat</h2>
+        <p class="mt-4 text-[15px]">Orchard Barn is an excellent choice for self catering accommodation in Devon at any time of year. During the summer months, it works perfectly as a base for exploring the countryside and enjoying long, relaxed evenings outdoors. In autumn, the surrounding landscapes take on rich colours, creating a peaceful setting for a quieter escape.</p>
+        <p class="mt-4 text-[15px]">Winter stays offer a cosy atmosphere, ideal for weekend holiday accommodation or longer breaks where comfort is key. Spring brings fresh energy to the area, making it a great time for family friendly accommodation and outdoor activities.</p>
+        <p class="mt-4 text-[14px] text-moss italic">A car is strongly recommended, as there are limited walking opportunities directly from the property due to the busy roads nearby. Most walking routes and scenic areas are best accessed by a short drive.</p>
+      </article>
+        <div class="mt-6 flex flex-wrap gap-2" role="group" aria-label="Show a place on the map" id="map-places">
+          <button type="button" class="chip" aria-pressed="true" data-place="barn">Orchard Barn</button>
+          <button type="button" class="chip" aria-pressed="false" data-place="tiverton">Tiverton</button>
+          <button type="button" class="chip" aria-pressed="false" data-place="exmoor">Exmoor National Park</button>
+          <button type="button" class="chip" aria-pressed="false" data-place="north">North Devon coast</button>
+          <button type="button" class="chip" aria-pressed="false" data-place="south">South Devon coast</button>
+        </div>
+      </div>
+      <div class="lg:col-span-7">
+        <div class="map-frame rounded-3xl overflow-hidden relative" style="box-shadow: var(--shadow-lift)">
+          <div id="map" class="w-full h-[380px] md:h-[460px]" role="region" aria-label="Map showing Orchard Barn near Bampton and Tiverton, Exmoor and the Devon coasts"></div>
+          <p id="map-hint" class="map-hint">Click the map to zoom with your mouse wheel</p>
+        </div>
+        <p class="mt-3 text-[13px] text-moss">Exmoor and the coasts are shown as general areas. <a class="ilink" href="https://www.openstreetmap.org/?mlat=50.975255&amp;mlon=-3.504096#map=13/50.9753/-3.5041" target="_blank" rel="noopener">Open in OpenStreetMap</a></p>
+      </div>
+    </div>
+
+    <div class="mt-16 md:mt-20 grid md:grid-cols-2 lg:grid-cols-3 gap-10 md:gap-14">
+      <article>
+        <h2 class="text-[28px] md:text-[32px] text-slate">Perfect for family holidays and celebrations</h2>
+        <p class="mt-4 text-[15px]">Orchard Barn is especially popular for family holiday rentals and birthday celebrations, particularly for guests over 30 who are looking for a more relaxed and comfortable setting. The space allows families and groups to come together without the restrictions often found in hotels or smaller properties. Whether you are celebrating a milestone birthday or planning a family gathering, the barn provides the flexibility needed to make the occasion your own.</p>
+      </article>
+      <article>
+        <h2 class="text-[28px] md:text-[32px] text-slate">Luxury self-catering features</h2>
+        <p class="mt-4 text-[15px]">The property includes access to a sauna, offering a chance to fully relax during your stay, as well as outdoor space with a barbecue that is ideal for social meals in warmer months. The accommodation is fully equipped for self-catered stays, giving you everything you need to prepare meals and settle in with ease. For those who prefer not to cook, catering can also be arranged, adding another layer of convenience.</p>
+      </article>
+      <article>
+        <h2 class="text-[28px] md:text-[32px] text-slate">Why choose Orchard Barn?</h2>
+        <p class="mt-4 text-[15px]">Choosing Orchard Barn means choosing a high-quality barn conversion in a peaceful Devon setting, with the added benefit of being part of Duvale Priory near Tiverton. The location offers both seclusion and accessibility, allowing guests to enjoy the countryside while still being within reach of local attractions. With a strong focus on comfort and experience, Orchard Barn provides a reliable and enjoyable choice for anyone looking for barn accommodation in Devon.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq" class="section bg-stone-50 border-t border-stone-200">
+  <div class="mx-auto max-w-7xl px-5 md:px-10 grid lg:grid-cols-12 gap-10">
+    <div class="lg:col-span-4">
+      <h2 class="text-[40px] md:text-[56px] text-slate">Questions people ask</h2>
+      <p class="mt-5 text-[15px] text-ink/75">Something else on your mind? Call <a class="ilink" href="tel:07790837317">07790 837317</a> or email <a class="ilink" href="mailto:info@duvalepriory.co.uk">info@duvalepriory.co.uk</a>.</p>
+    </div>
+    <div class="lg:col-span-8" id="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false" aria-controls="fa1" id="fq1"><span class="display text-[20px] md:text-[24px] text-slate">What makes Orchard Barn a good choice for barn accommodation in Devon?</span><span class="faq-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M7 1v12M1 7h12" stroke="currentColor" stroke-width="1.5"/></svg></span></button>
+        <div class="faq-a" id="fa1" role="region" aria-labelledby="fq1"><div><p class="pb-7 text-[15px] measure">Orchard Barn offers a spacious and well-designed barn conversion that is ideal for guests looking for comfortable and high-quality barn accommodation in Devon. Located near Tiverton, it provides a peaceful countryside setting while still being within easy reach of local attractions and amenities. The property combines traditional character with modern features, creating a welcoming space that suits both short breaks and longer stays.</p><p class="pb-7 text-[15px] measure">Guests can enjoy the flexibility of a fully self-contained accommodation, allowing them to plan their time exactly as they wish. The layout is particularly well-suited to groups, offering plenty of room to relax and socialise without feeling restricted. With added features such as a sauna and outdoor space, Orchard Barn delivers a more premium experience than many standard holiday rentals, making it a popular choice for those seeking a relaxed yet well-equipped stay in Devon.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false" aria-controls="fa2" id="fq2"><span class="display text-[20px] md:text-[24px] text-slate">Is Orchard Barn suitable for family holidays and group stays?</span><span class="faq-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M7 1v12M1 7h12" stroke="currentColor" stroke-width="1.5"/></svg></span></button>
+        <div class="faq-a" id="fa2" role="region" aria-labelledby="fq2"><div><p class="pb-7 text-[15px] measure">Yes, Orchard Barn is an excellent option for family holidays and group self catering accommodation in Devon. The property has been designed with space and comfort in mind, making it easy for larger groups to stay together while still enjoying a sense of privacy. Families often choose Orchard Barn because it allows them to spend quality time together in a relaxed environment without the limitations of hotel stays.</p><p class="pb-7 text-[15px] measure">The open living areas provide a central space for socialising, dining, and relaxing, while the surrounding countryside offers opportunities for outdoor activities. It is also a great choice for multi-generational family trips, as the layout can comfortably accommodate a mix of ages. Whether you are planning a family holiday rental for a week or a shorter weekend break, Orchard Barn provides a flexible and welcoming setting that works well for a variety of group sizes and occasions.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false" aria-controls="fa3" id="fq3"><span class="display text-[20px] md:text-[24px] text-slate">Can Orchard Barn be used for birthday celebrations?</span><span class="faq-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M7 1v12M1 7h12" stroke="currentColor" stroke-width="1.5"/></svg></span></button>
+        <div class="faq-a" id="fa3" role="region" aria-labelledby="fq3"><div><p class="pb-7 text-[15px] measure">Orchard Barn is particularly well suited to birthday celebrations, especially for guests over 30 who are looking for a more relaxed and comfortable setting. The spacious layout allows groups to come together and celebrate without feeling crowded, while the countryside location near Tiverton adds a sense of privacy and exclusivity.</p><p class="pb-7 text-[15px] measure">Self catering accommodation gives you the freedom to plan your celebration in your own way, whether that includes preparing meals together, arranging catering, or simply enjoying time as a group. The outdoor space with a barbecue is ideal for social gatherings during warmer months, while the indoor areas provide a cosy environment for evenings in. Because the property is designed for group stays, it offers the flexibility needed to create a celebration that feels personal and enjoyable, making it a popular choice for milestone birthdays and special occasions in Devon.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false" aria-controls="fa4" id="fq4"><span class="display text-[20px] md:text-[24px] text-slate">What facilities are included at Orchard Barn?</span><span class="faq-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M7 1v12M1 7h12" stroke="currentColor" stroke-width="1.5"/></svg></span></button>
+        <div class="faq-a" id="fa4" role="region" aria-labelledby="fq4"><div><p class="pb-7 text-[15px] measure">Orchard Barn offers a range of facilities designed to make your stay as comfortable and enjoyable as possible. As a fully furnished holiday accommodation, it includes everything you need for a self catered stay, from well-equipped kitchen facilities to comfortable living and sleeping areas.</p><p class="pb-7 text-[15px] measure">One of the standout features is the sauna, which provides a relaxing space to unwind during your stay. There is also outdoor space with a barbecue, making it easy to enjoy meals outside during the warmer months. The property is designed to be practical as well as welcoming, ensuring that guests can settle in quickly and feel at home. For those who prefer not to cook, catering can be arranged, offering additional convenience and flexibility. These features combine to create a well-rounded and enjoyable experience, whether you are staying for a short break or a longer holiday in Devon.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false" aria-controls="fa5" id="fq5"><span class="display text-[20px] md:text-[24px] text-slate">When is the best time to book Orchard Barn for a holiday in Devon?</span><span class="faq-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M7 1v12M1 7h12" stroke="currentColor" stroke-width="1.5"/></svg></span></button>
+        <div class="faq-a" id="fa5" role="region" aria-labelledby="fq5"><div><p class="pb-7 text-[15px] measure">Orchard Barn is a great choice for self-catering holiday breaks throughout the year, with each season offering a slightly different experience. Summer is ideal for those looking to enjoy the outdoor space, including the barbecue area, and to explore the Devon countryside in warmer weather.</p><p class="pb-7 text-[15px] measure">Autumn brings a quieter atmosphere and beautiful natural scenery, making it perfect for a more relaxed escape. Winter stays are particularly appealing for those seeking a cosy retreat, with the added benefit of the sauna providing a place to unwind after a day out. Spring offers a fresh and peaceful setting, ideal for family-friendly accommodation and countryside walks. Because the property is designed for comfort in all seasons, there is no single best time to visit. It depends on whether you prefer a lively summer break or a quieter, more restful stay in Devon.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ CONTACT / FOOTER ============ -->
+<footer id="contact" class="relative slate-band grain text-stone-50 overflow-hidden">
+  <div class="relative z-10 mx-auto max-w-7xl px-5 md:px-10 pt-20 md:pt-28 pb-32 md:pb-16">
+    <div class="grid lg:grid-cols-12 gap-12">
+      <div class="lg:col-span-6">
+        <h2 class="text-[44px] md:text-[64px]">Bring everyone together at Duvale</h2>
+        <p class="mt-5 text-[17px] text-stone-50/75 measure">Tell us your dates and how many are coming, and the team at Duvale Priory will get back to you.</p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a class="btn btn-gold" href="mailto:info@duvalepriory.co.uk?subject=Orchard%20Barn%20enquiry">Email info@duvalepriory.co.uk</a>
+          <a class="btn btn-ghost" href="tel:07790837317">Call 07790 837317</a>
+        </div>
+      </div>
+      <div class="lg:col-span-5 lg:col-start-8">
+      <dl class="grid sm:grid-cols-2 gap-8 text-[15px]">
+        <div><dt class="text-stone-50/55 text-[13px]">Telephone</dt><dd class="mt-1"><a class="hover:text-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold rounded active:opacity-70" href="tel:07790837317">07790 837317</a></dd></div>
+        <div><dt class="text-stone-50/55 text-[13px]">Email</dt><dd class="mt-1"><a class="hover:text-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold rounded active:opacity-70" href="mailto:info@duvalepriory.co.uk">info@duvalepriory.co.uk</a></dd></div>
+        <div class="sm:col-span-2"><dt class="text-stone-50/55 text-[13px]">Address</dt><dd class="mt-1">Duvale Barton Priory, Bampton,<br>Tiverton, Devon, EX16 9EG</dd></div>
+      </dl>
+      <nav aria-label="Duvale Priory pages" class="mt-10 pt-8 border-t border-white/10">
+        <ul class="grid grid-cols-2 gap-x-6 gap-y-2 text-[14px]">
+          <li><a class="flink" href="index.html">Homepage</a></li>
+          <li><a class="flink" href="duvale-barn.html">Duvale Barn</a></li>
+          <li><a class="flink" href="duvale-priory.html">Duvale Priory</a></li>
+          <li><a class="flink" href="https://www.duvalepriory.co.uk/weddings/">Weddings</a></li>
+          <li><a class="flink" href="https://www.duvalepriory.co.uk/company-retreats/">Company retreats</a></li>
+          <li><a class="flink" href="https://www.duvalepriory.co.uk/menus/">Menus</a></li>
+        </ul>
+      </nav>
+      </div>
+    </div>
+    <div class="mt-16 pt-8 border-t border-white/10 flex flex-col sm:flex-row gap-4 sm:items-center justify-between text-[13px] text-stone-50/50">
+      <a href="index.html" class="focusable rounded self-start" aria-label="Duvale Priory homepage"><img src="brand%20assets/Duvale-Priory-Logo-White.png" alt="" class="h-10 w-auto opacity-80"></a>
+      <p>© Duvale Priory Ltd</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ STICKY ENQUIRY BAR ============ -->
+<div id="sticky" class="fixed z-40 inset-x-0 bottom-0 md:bottom-5 md:flex md:justify-center pointer-events-none" aria-label="Quick enquiry">
+  <div class="pointer-events-auto">
+    <div class="flex items-center gap-3 md:gap-6 bg-slate/95 backdrop-blur text-stone-50 px-4 py-3 md:pl-7 md:pr-3 md:py-3 md:rounded-full" style="box-shadow: var(--shadow-float)">
+      <p class="text-[14px] leading-tight flex-none"><span class="display text-[17px] md:text-[18px] text-gold-soft">From £3,400</span><span class="hidden md:inline text-stone-50/60 ml-3">Sleeps up to 29</span></p>
+      <a href="tel:07790837317" class="btn btn-ghost !py-3 !px-5 text-[14px] flex-1 md:flex-none">Call</a>
+      <a href="#prices" class="btn btn-gold !py-3 !px-5 text-[14px] flex-[2] md:flex-none"><span class="md:hidden">Enquire</span><span class="hidden md:inline">Check prices and enquire</span></a>
+    </div>
+  </div>
+</div>
+
+<!-- ============ LIGHTBOX ============ -->
+<div id="lightbox" class="fixed inset-0 z-[60] bg-[#0f1411]/95 flex items-center justify-center" role="dialog" aria-modal="true" aria-label="Photo viewer" aria-hidden="true">
+  <img id="lb-img" alt="" class="max-h-[82vh] max-w-[92vw] rounded-lg object-contain" style="box-shadow: var(--shadow-float)">
+  <p id="lb-cap" class="absolute bottom-6 left-1/2 -translate-x-1/2 text-stone-50/75 text-[14px] text-center w-[80vw]"></p>
+  <button class="lb-btn absolute top-5 right-5" id="lb-close" aria-label="Close photo viewer"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M3 3l12 12M15 3L3 15" stroke="currentColor" stroke-width="1.6"/></svg></button>
+  <button class="lb-btn absolute left-4 md:left-8 top-1/2 -translate-y-1/2" id="lb-prev" aria-label="Previous photo"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M11 3L5 9l6 6" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></button>
+  <button class="lb-btn absolute right-4 md:right-8 top-1/2 -translate-y-1/2" id="lb-next" aria-label="Next photo"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M7 3l6 6-6 6" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></button>
+  <p id="lb-count" class="absolute top-7 left-6 text-stone-50/70 text-[14px]"></p>
+</div>
+
+<script>
+(() => {
+  const $ = (s, el = document) => el.querySelector(s);
+  const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const A = 'brand%20assets/';
+
+  /* @@PROPERTY: everything specific to this place to stay. Generated from duvale-barn.html by build.py. */
+  const P = {
+    name: "Orchard Barn",
+    key: "orchard-barn-room-plan",
+    sleeps: 29, rooms: 10,
+    extra: null,
+    img: { thumb: 'orchard/thumb/', full: 'orchard/' },
+  };
+  // bed codes: d = double, s = single
+  const STAIRS = [
+    { n: 1, note: "There is a bathroom on the landing.", rooms: [
+      { n: 1, beds: "dss", text: "1 double and 2 singles", bath: "En-suite shower" },
+      { n: 2, beds: "ss", text: "2 singles", bath: null },
+      { n: 3, beds: "ds", text: "1 double and 1 single", bath: null } ] },
+    { n: 2, note: "There is a shower room on the landing.", rooms: [
+      { n: 4, beds: "dss", text: "1 double and 2 singles", bath: "En-suite shower" },
+      { n: 5, beds: "d", text: "1 double", bath: null },
+      { n: 6, beds: "ds", text: "1 double and 1 single", bath: null } ] },
+    { n: 3, note: "There is a shower room on the landing, and two more toilets downstairs.", rooms: [
+      { n: 7, beds: "ds", text: "1 double and 1 single", bath: "En-suite shower" },
+      { n: 8, beds: "ss", text: "2 singles", bath: null },
+      { n: 9, beds: "ds", text: "1 double and 1 single", bath: null },
+      { n: 10, beds: "ds", text: "1 double and 1 single, downstairs", bath: "Shower room and toilet suitable for a disabled person" } ] },
+  ];
+  const PHOTOS = [
+    ["image00006.jpg", "outside", "Lawn in front of the barns"],
+    ["image00001-3.jpg", "living", "The long lounge with fairy lights"],
+    ["2-3.jpg", "garden", "The breeze house"],
+    ["5c1578f7-5303-4870-b0f1-f7f0e9fa038b_orig.jpg", "bedroom", "Double bedroom"],
+    ["image00002-1.jpg", "living", "Kitchen with range cooker"],
+    ["3-3.jpg", "garden", "The sauna lit up at night"],
+    ["image00004-3.jpeg", "garden", "Patio and breeze house at dusk"],
+    ["a34d6034-b092-4b9b-ab5e-4cb02c1f3b79_orig.jpg", "living", "Lounge with wood burner"],
+    ["3e08df7a-4b95-4109-9dce-869933415850_orig.jpg", "bedroom", "Double bedroom with an iron bedstead"],
+    ["image00001-3.jpeg", "garden", "The hot tub"],
+    ["image00001-small-house.jpg", "garden", "The BBQ hut"],
+    ["a4f2295b-9f48-4a12-a919-170e35d06e4b_orig.jpg", "outside", "Orchard Barn garden area with large BBQ area"],
+    ["image00001-5.jpeg", "garden", "Inside the breeze house"],
+    ["66c67345-57e0-4434-9b7a-9d6f999cd408_orig.jpg", "bedroom", "Bedroom with three beds"],
+    ["image00003-3.jpeg", "living", "Lounge with log burner and brick chimney"],
+    ["a6ef8390-466e-4db0-9f0d-4be4840c0a98_orig.jpg", "bathroom", "Accessible shower room"],
+    ["4-2.jpg", "garden", "Sauna benches and stove"],
+    ["image00002-4.jpeg", "outside", "Children's climbing frame"],
+    ["image00002-3.jpg", "living", "Lounge with fairy lights"],
+    ["426eddf2-fe20-4bb7-b83f-1906dfe22128_orig.jpg", "bedroom", "Bedroom with a stone wall"],
+    ["image00003-5.jpeg", "garden", "The BBQ hut at dusk"],
+    ["p2.jpg", "outside", "Patio and breeze house beside the barn"],
+    ["image00003.jpg", "living", "Kitchen"],
+    ["0e619ad1-21c2-45a7-b8a0-19d8fab6fa82_orig.jpg", "bathroom", "Shower room"],
+    ["image00001-6.jpeg", "garden", "Fire pit inside the BBQ hut"],
+    ["14d862a5-8954-4e22-b7f3-5ef50de0374b_orig.jpg", "bathroom", "Shower room with grab rails"],
+    ["7d93d7ea-4414-4727-9b60-f7a3b21defde_orig.jpg", "living", "Lounge with red sofas"],
+    ["1dfe3b7b-7711-4835-914f-2cee8596cba4_orig.jpg", "outside", "Sunset over the barns"],
+    ["image00004-2.jpeg", "garden", "Breeze house seating"],
+    ["6891c2ce-46b3-4647-849f-34c419e6bd9d_orig.jpg", "bedroom", "Bedroom with patchwork quilts"],
+    ["image00001-1.jpg", "living", "Kitchen and long dining table"],
+    ["9098ee6a-ebda-4361-9135-250b8b8e116c_orig.jpg", "bathroom", "Bathroom"],
+    ["2-2.jpg", "outside", "The barns across the gravel drive"],
+    ["c16b8205-aab9-410a-a176-06f623ed7c89_orig.jpg", "garden", "Picnic benches by the BBQ area"],
+    ["87871192-490f-430e-837d-984d370a56c9_orig.jpg", "bedroom", "Bedroom with a double and a single bed"],
+    ["image00003-2.jpg", "living", "The lounges one after another"],
+    ["1-3.jpg", "garden", "Inside the log-fired sauna"],
+    ["d6c4b8a1-7f7e-44ad-a172-a7dcf308403e_orig.jpg", "outside", "Lawn and trees"],
+    ["894d1de6-01d5-4a29-a3fd-2944d788dc57_orig.jpg", "bedroom", "Bedroom with patio doors"],
+    ["0f164178-b9b9-420c-8e93-281591cb2127_orig.jpg", "bathroom", "Shower room with skylight"],
+    ["image00002-5.jpeg", "garden", "Breeze house with day bed"],
+    ["bf11ccc8-10f5-4378-b53c-d2846a85d6c3_orig.jpg", "bedroom", "Double bedroom with chest of drawers"],
+    ["p1.jpg", "outside", "The barns from the gravel drive"],
+    ["image00002-6.jpeg", "garden", "Looking into the BBQ hut"],
+    ["d43bfe15-21cf-40cb-b761-e6d5286c4790_orig.jpg", "bedroom", "Double bedroom"],
+    ["1-2.jpg", "garden", "Patio sofas beside the breeze house"],
+    ["02dfee02-740e-4bde-930b-ab697cba23af_orig.jpg", "bedroom", "Bedroom with two beds"],
+    ["field-beside-gravel.jpg", "outside", "Field beside the gravel drive"],
+    ["62956efc-f1c2-4602-a7a1-826dafb1e1b0_orig.jpg", "garden", "Terrace and covered BBQ"],
+    ["1d586cef-211d-4c53-bd66-56f0b3518381_orig.jpg", "bedroom", "Bedroom with a double and a single bed"],
+    ["image00003-4.jpeg", "garden", "View from the breeze house"],
+    ["d95118c2-c194-4eea-bed1-8e047506061c_orig.jpg", "bedroom", "Bedroom with two beds"],
+    ["image00005-2.jpeg", "outside", "Gravel drive and lawn"],
+    ["close-up-bench.jpg", "garden", "The sauna in the garden"],
+    ["f6b4addf-c632-41a0-8fa1-dfda6f428dc7_orig.jpg", "bedroom", "Double bedroom"],
+    ["9a6ee9d2-2de6-436a-b15a-14c3ae57a697_orig.jpg", "bedroom", "Bed with a patchwork quilt"],
+    ["f74373d2-1cb9-47c0-a4a1-b191b7a242c0_orig.jpg", "bedroom", "Bedroom with a stone wall and armchair"],
+    ["shelter-fence-garden-gravel.jpg", "garden", "The sauna in its own garden"],
+    ["image00001-4.jpeg", "garden", "Breeze house lights"],
+  ];
+  const SIZES = {"9a6ee9d2-2de6-436a-b15a-14c3ae57a697_orig.jpg": [3, 4]};
+  const SETS = {
+    lounges: ["image00001-3.jpg", "image00003-2.jpg", "image00002-3.jpg", "7d93d7ea-4414-4727-9b60-f7a3b21defde_orig.jpg", "a34d6034-b092-4b9b-ab5e-4cb02c1f3b79_orig.jpg", "image00003-3.jpeg"],
+    kitchen: ["image00002-1.jpg", "image00003.jpg", "image00001-1.jpg"],
+    breeze: ["2-3.jpg", "image00001-5.jpeg", "image00004-2.jpeg", "image00002-5.jpeg", "image00001-4.jpeg", "image00003-4.jpeg", "1-2.jpg"],
+    sauna: ["3-3.jpg", "4-2.jpg", "1-3.jpg", "shelter-fence-garden-gravel.jpg", "close-up-bench.jpg"],
+    hottub: ["image00001-3.jpeg"],
+    garden: ["image00004-3.jpeg", "image00001-small-house.jpg", "image00003-5.jpeg", "image00001-6.jpeg", "image00002-6.jpeg", "62956efc-f1c2-4602-a7a1-826dafb1e1b0_orig.jpg", "c16b8205-aab9-410a-a176-06f623ed7c89_orig.jpg", "image00002-4.jpeg", "a4f2295b-9f48-4a12-a919-170e35d06e4b_orig.jpg"],
+    bedrooms: ["5c1578f7-5303-4870-b0f1-f7f0e9fa038b_orig.jpg", "3e08df7a-4b95-4109-9dce-869933415850_orig.jpg", "66c67345-57e0-4434-9b7a-9d6f999cd408_orig.jpg", "426eddf2-fe20-4bb7-b83f-1906dfe22128_orig.jpg", "894d1de6-01d5-4a29-a3fd-2944d788dc57_orig.jpg", "d43bfe15-21cf-40cb-b761-e6d5286c4790_orig.jpg"],
+  };
+  const PLACES = {
+    barn:     { ll: [50.975255, -3.504096], z: 13, name: "Orchard Barn", text: 'Duvale Barton Priory, Bampton, Tiverton, Devon, EX16 9EG' },
+    tiverton: { ll: [50.9025, -3.4893], z: 12, name: 'Tiverton', text: "Independent shops, caf\u00e9s, historic attractions and traditional pubs." },
+    exmoor:   { ll: [51.135, -3.64], z: 10, name: 'Exmoor National Park', text: "Breathtaking scenery throughout every season." },
+    north:    { ll: [51.19, -4.11], z: 10, name: 'North Devon coast', text: "Beautiful beaches and coastal walks for a day trip." },
+    south:    { ll: [50.60, -3.42], z: 10, name: 'South Devon coast', text: "Beautiful beaches and coastal walks for a day trip." },
+  };
+  /* @@END */
+
+  /* ---------- Header + sticky bar ---------- */
+  const hdr = $('#hdr'), sticky = $('#sticky'), hero = $('#top'), contact = $('#contact');
+  const onScroll = () => {
+    const y = scrollY;
+    hdr.classList.toggle('solid', y > 40);
+    const pastHero = y > hero.offsetHeight * .8;
+    const atContact = contact.getBoundingClientRect().top < innerHeight * .9;
+    const atPrices = (() => { const r = $('#prices').getBoundingClientRect(); return r.top < innerHeight * .6 && r.bottom > innerHeight * .3; })();
+    // The walk-through stage carries its own button, so the bar stays out of its way while pinned
+    const atWalk = (() => { const w = $('#walk.is-live'); if (!w) return false; const r = w.getBoundingClientRect(); return r.top < innerHeight * .9 && r.bottom > innerHeight * .5; })();
+    sticky.classList.toggle('show', pastHero && !atContact && !atPrices && !atWalk);
+  };
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  /* ---------- Bedroom explorer ---------- */
+  const sleeps = beds => [...beds].reduce((t, c) => t + (c === 'd' ? 2 : c === 's' ? 1 : 2), 0);
+  const bedsHTML = beds => [...beds].map(c => `<span class="bed ${c}"></span>`).join('');
+  let bunks = false, sel = 0;
+  const esc = s => s.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const PLAN_KEY = P.key;
+  let plan = {}, estReady = false;
+  try { plan = JSON.parse(localStorage.getItem(PLAN_KEY)) || {}; } catch { plan = {}; }
+  const ALL_ROOMS = STAIRS.flatMap(st => st.rooms.map(r => ({ ...r, stair: st.n })));
+
+  const bays = $('.bays');
+  bays.style.setProperty('--bays', STAIRS.length);
+  bays.innerHTML = STAIRS.map((st, i) => {
+    const total = st.rooms.reduce((t, r) => t + sleeps(r.beds), 0);
+    return `<button class="bay" role="tab" id="tab-${i}" aria-controls="stair-panel" aria-selected="false" data-i="${i}">
+      <span class="flex items-center justify-between gap-2">
+        <span class="display text-slate text-[22px] md:text-[20px] leading-none"><span class="sr-only md:not-sr-only">Staircase </span>${st.n}</span>
+        <svg class="stair-glyph hidden md:block text-gold-deep" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 20h5v-5h5v-5h5V5h3"/></svg>
+      </span>
+      <span class="text-[12px] text-moss leading-tight"><span class="bay-sleeps" data-base="${total}">${total}</span> guests</span>
+      <span class="flex flex-col-reverse gap-[4px] mt-auto">
+        ${st.rooms.map(r => `<span class="room-cell" data-room="${r.n}" title="Bedroom ${r.n}">${bedsHTML(r.beds)}</span>`).join('')}
+        ${st.bunk ? `<span class="room-cell bunk" title="Optional bunk room">${bedsHTML('b')}</span>` : ''}
+      </span>
+    </button>`;
+  }).join('');
+
+  const panel = $('#stair-panel');
+  const renderPanel = i => {
+    const st = STAIRS[i];
+    const total = st.rooms.reduce((t, r) => t + sleeps(r.beds), 0) + (st.bunk && bunks ? 2 : 0);
+    panel.setAttribute('aria-labelledby', `tab-${i}`);
+    panel.innerHTML = `
+      <div class="flex flex-wrap items-baseline justify-between gap-3">
+        <h3 class="text-[30px] md:text-[36px] text-slate">Staircase ${st.n}</h3>
+        <p class="text-[15px] text-moss">${st.rooms.length + (st.bunk && bunks ? 1 : 0)} bedrooms, sleeps ${total}</p>
+      </div>
+      <ul class="mt-6 grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        ${st.rooms.map(r => `
+          <li class="room-card p-5 flex flex-col gap-4 ${plan[r.n] ? 'is-named' : ''}" data-room="${r.n}">
+            <div class="flex items-center justify-between"><p class="font-medium">Bedroom ${r.n}</p><p class="text-[13px] text-moss">Sleeps ${sleeps(r.beds)}</p></div>
+            <div class="flex gap-1.5 items-end h-5">${bedsHTML(r.beds)}</div>
+            <p class="text-[15px] leading-snug">${r.text}</p>
+            ${r.bath ? `<p class="text-[13px] text-gold-deep">${r.bath}</p>` : ''}
+            <label class="mt-auto block">
+              <span class="sr-only">Who's sleeping in bedroom ${r.n}?</span>
+              <input class="room-name" data-room="${r.n}" type="text" maxlength="40" autocomplete="off" placeholder="Who's sleeping here?" value="${esc(plan[r.n] || '')}">
+            </label>
+          </li>`).join('')}
+        ${st.bunk ? `
+          <li class="room-card p-5 flex flex-col gap-4 ${bunks ? '' : 'opacity-60'}" style="${bunks ? '' : 'box-shadow:none;outline:1px dashed #BFB485;outline-offset:-1px;background:transparent'}">
+            <div class="flex items-center justify-between"><p class="font-medium">Small bunk room</p><p class="text-[13px] text-moss">Optional</p></div>
+            <div class="flex gap-1.5 items-end h-5">${bedsHTML('b')}</div>
+            <p class="text-[15px] leading-snug">Can be added to this area at an additional cost.</p>
+            <p class="mt-auto text-[13px] text-gold-deep">${bunks ? 'Included in your total' : 'Switch on bunk rooms above to include'}</p>
+          </li>` : ''}
+      </ul>
+      ${st.note ? `<p class="mt-5 text-[14px] text-ink/75">${st.note}</p>` : ''}`;
+  };
+
+  const selectStair = (i, focus) => {
+    sel = i;
+    bays.classList.add('has-sel');
+    $$('.bay', bays).forEach((b, j) => { b.setAttribute('aria-selected', j === i); b.tabIndex = j === i ? 0 : -1; });
+    if (focus) $(`#tab-${i}`).focus();
+    if (reduce) return renderPanel(i);
+    panel.classList.add('swap');
+    setTimeout(() => { renderPanel(i); panel.classList.remove('swap'); }, 180);
+  };
+  bays.addEventListener('click', e => { const b = e.target.closest('.bay'); if (b) selectStair(+b.dataset.i); });
+  bays.addEventListener('keydown', e => {
+    const k = { ArrowRight: 1, ArrowLeft: -1, ArrowDown: 1, ArrowUp: -1 }[e.key];
+    if (k) { e.preventDefault(); selectStair((sel + k + STAIRS.length) % STAIRS.length, true); }
+    if (e.key === 'Home') { e.preventDefault(); selectStair(0, true); }
+    if (e.key === 'End') { e.preventDefault(); selectStair(STAIRS.length - 1, true); }
+  });
+  $$('.bay', bays).forEach((b, j) => { b.setAttribute('aria-selected', j === 0); b.tabIndex = j === 0 ? 0 : -1; });
+  bays.classList.add('has-sel');
+  renderPanel(0);
+
+  /* ---------- Room planner ---------- */
+  const planCopy = $('#plan-copy'), planClear = $('#plan-clear'), planLive = $('#plan-live');
+  const planText = () => {
+    const named = ALL_ROOMS.filter(r => plan[r.n]);
+    if (!named.length) return '';
+    let out = `${P.name} room plan\n`, last = 0;
+    named.forEach(r => {
+      if (r.stair !== last) { out += `\nStaircase ${r.stair}\n`; last = r.stair; }
+      out += `  Bedroom ${r.n} (${r.text}): ${plan[r.n]}\n`;
+    });
+    return out;
+  };
+  const syncPlan = () => {
+    const n = ALL_ROOMS.filter(r => plan[r.n]).length;
+    $('#plan-count').textContent = n;
+    $('#plan-fill').style.transform = `scaleX(${n / ALL_ROOMS.length})`;
+    $('#plan-status').textContent = n
+      ? (n === ALL_ROOMS.length ? 'Every bedroom has a name. Copy the plan to share it with your group.' : `${ALL_ROOMS.length - n} bedrooms still need a name. Your plan is saved on this device.`)
+      : "Type a name into any bedroom to start a room plan. It's saved on this device.";
+    planCopy.disabled = planClear.disabled = $('#plan-share').disabled = !n;
+    $$('.room-cell[data-room]').forEach(c => c.classList.toggle('named', !!plan[c.dataset.room]));
+    $$('.bay').forEach((b, i) => {
+      const names = STAIRS[i].rooms.filter(r => plan[r.n]).length;
+      b.setAttribute('aria-label', `Staircase ${STAIRS[i].n}, sleeps ${b.querySelector('.bay-sleeps').textContent}${names ? `, ${names} of ${STAIRS[i].rooms.length} rooms named` : ''}`);
+    });
+    try { localStorage.setItem(PLAN_KEY, JSON.stringify(plan)); } catch {}
+    if (estReady) updateEstimate();
+  };
+  panel.addEventListener('input', e => {
+    const inp = e.target.closest('.room-name'); if (!inp) return;
+    const v = inp.value.trim();
+    if (v) plan[inp.dataset.room] = v; else delete plan[inp.dataset.room];
+    inp.closest('.room-card').classList.toggle('is-named', !!v);
+    syncPlan();
+  });
+  // Link each bedroom card to its cell in the barn drawing
+  const hl = (room, on) => { const c = $(`.room-cell[data-room="${room}"]`); if (c) c.classList.toggle('hl', on); };
+  panel.addEventListener('pointerover', e => { const c = e.target.closest('.room-card[data-room]'); if (c) hl(c.dataset.room, true); });
+  panel.addEventListener('pointerout', e => { const c = e.target.closest('.room-card[data-room]'); if (c && !c.contains(e.relatedTarget)) hl(c.dataset.room, false); });
+  panel.addEventListener('focusin', e => { const c = e.target.closest('.room-card[data-room]'); if (c) hl(c.dataset.room, true); });
+  panel.addEventListener('focusout', e => { const c = e.target.closest('.room-card[data-room]'); if (c) hl(c.dataset.room, false); });
+
+  planCopy.addEventListener('click', async () => {
+    const txt = planText();
+    try { await navigator.clipboard.writeText(txt); }
+    catch { const t = document.createElement('textarea'); t.value = txt; document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); }
+    planCopy.textContent = 'Copied'; planLive.textContent = 'Room plan copied to the clipboard.';
+    setTimeout(() => { planCopy.textContent = 'Copy room plan'; }, 1800);
+  });
+  planClear.addEventListener('click', () => {
+    if (!confirm('Clear every name from the room plan?')) return;
+    plan = {}; renderPanel(sel); syncPlan(); planLive.textContent = 'Room plan cleared.';
+  });
+  syncPlan();
+
+  const tween = (el, to) => {
+    const from = +el.textContent;
+    if (reduce || from === to) { el.textContent = to; return; }
+    const t0 = performance.now(), d = 600;
+    const step = t => { const p = Math.min(1, (t - t0) / d), e = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(from + (to - from) * e); if (p < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  };
+  const toggle = $('#bunk-toggle');
+  if (toggle) toggle.addEventListener('click', () => {
+    bunks = !bunks;
+    toggle.setAttribute('aria-checked', bunks);
+    tween($('#cap-guests'), bunks ? P.extra.sleeps : P.sleeps);
+    tween($('#cap-rooms'), bunks ? P.extra.rooms : P.rooms);
+    $$('.room-cell.bunk').forEach(c => c.classList.toggle('on', bunks));
+    $$('.bay-sleeps').forEach((s, i) => { s.textContent = +s.dataset.base + (STAIRS[i].bunk && bunks ? 2 : 0); });
+    renderPanel(sel);
+    syncPlan();
+  });
+
+  // One deliberate reveal: the barn cross-section rises in.
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .2 });
+  $$('.reveal').forEach(el => io.observe(el));
+
+  /* ---------- Gallery ---------- */
+  const grid = $('#grid');
+  grid.innerHTML = PHOTOS.map(([f, c, alt], i) =>
+    `<button class="g-item photo" data-c="${c}" data-i="${i}" aria-label="Open photo: ${alt}">
+       <img src="${A}${P.img.thumb}${f}" data-full="${A}${P.img.full}${f}" alt="${alt}" loading="lazy" decoding="async" width="${SIZES[f]?.[0] || 4}" height="${SIZES[f]?.[1] || 3}"><span class="shade"></span>
+     </button>`).join('');
+  const items = $$('.g-item', grid);
+  const visible = () => items.filter(b => !b.hidden);
+  const count = $('#g-count'), more = $('#g-more');
+  const PREVIEW = 12;
+  let filter = 'all', expanded = false;
+  const applyFilter = animate => {
+    const matches = items.filter(b => filter === 'all' || b.dataset.c === filter);
+    const limit = expanded ? Infinity : PREVIEW;
+    items.forEach(b => {
+      const k = matches.indexOf(b), show = k > -1 && k < limit;
+      if (show && b.hidden && animate && !reduce) { b.hidden = false; b.animate([{ opacity: 0, transform: 'scale(.96)' }, { opacity: 1, transform: 'none' }], { duration: 450, easing: 'cubic-bezier(.16,1,.3,1)' }); }
+      else b.hidden = !show;
+    });
+    more.hidden = visible().length >= matches.length;
+    more.textContent = `Show all ${matches.length} photos`;
+    count.textContent = `Showing ${visible().length} of ${matches.length} photos`;
+  };
+  applyFilter(false);
+  more.addEventListener('click', () => {
+    const first = visible().length; expanded = true; applyFilter(true);
+    const next = visible()[first]; if (next) next.focus({ preventScroll: true });
+  });
+
+  $('#filters').addEventListener('click', e => {
+    const chip = e.target.closest('.chip'); if (!chip) return;
+    $$('.chip').forEach(c => c.setAttribute('aria-pressed', c === chip));
+    filter = chip.dataset.f; applyFilter(true);
+  });
+
+  /* ---------- Lightbox ---------- */
+  const lb = $('#lightbox'), lbImg = $('#lb-img'), lbCap = $('#lb-cap'), lbCount = $('#lb-count');
+  // list holds { full, alt } entries, so the viewer can show the gallery or any themed photo set
+  let list = [], cur = 0, opener = null;
+  const show = (i, dir = 0) => {
+    cur = (i + list.length) % list.length;
+    const it = list[cur];
+    const swap = () => { lbImg.src = it.full; lbImg.alt = it.alt; lbCap.textContent = it.alt; lbCount.textContent = `${cur + 1} / ${list.length}`; lbImg.classList.remove('out'); };
+    if (reduce || !dir) return swap();
+    lbImg.classList.add('out'); setTimeout(swap, 160);
+  };
+  const openList = (items, start, from) => {
+    list = items; opener = from; show(start);
+    lb.classList.add('open'); lb.setAttribute('aria-hidden', 'false'); document.body.style.overflow = 'hidden'; $('#lb-close').focus();
+    // warm the neighbours so arrowing feels instant
+    [1, -1].forEach(d => { const n = list[(start + d + list.length) % list.length]; if (n) new Image().src = n.full; });
+  };
+  const close = () => { lb.classList.remove('open'); lb.setAttribute('aria-hidden', 'true'); document.body.style.overflow = ''; opener && opener.focus(); };
+  grid.addEventListener('click', e => {
+    const b = e.target.closest('.g-item'); if (!b) return;
+    const vis = visible();
+    openList(vis.map(x => { const im = $('img', x); return { full: im.dataset.full, alt: im.alt }; }), vis.indexOf(b), b);
+  });
+
+  /* Themed photo sets for the collage and facilities list */
+  const byFile = Object.fromEntries(PHOTOS.map(([f, , alt]) => [f, alt]));
+  $$('.set-open').forEach(btn => {
+    const files = SETS[btn.dataset.set];
+    const th = $('.fac-thumb', btn); if (th) th.style.backgroundImage = `url("${A}${P.img.thumb}${files[0]}")`;
+    btn.addEventListener('click', () => openList(files.map(f => ({ full: A + P.img.full + f, alt: byFile[f] || '' })), 0, btn));
+  });
+  $('#lb-close').onclick = close;
+  $('#lb-prev').onclick = () => show(cur - 1, -1);
+  $('#lb-next').onclick = () => show(cur + 1, 1);
+  lb.addEventListener('click', e => { if (e.target === lb) close(); });
+  addEventListener('keydown', e => {
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowRight') show(cur + 1, 1);
+    if (e.key === 'ArrowLeft') show(cur - 1, -1);
+    if (e.key === 'Tab') { const f = [$('#lb-close'), $('#lb-prev'), $('#lb-next')]; const i = f.indexOf(document.activeElement);
+      e.preventDefault(); f[(i + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus(); }
+  });
+  let tx = null;
+  lb.addEventListener('touchstart', e => tx = e.touches[0].clientX, { passive: true });
+  lb.addEventListener('touchend', e => { if (tx === null) return; const dx = e.changedTouches[0].clientX - tx; if (Math.abs(dx) > 45) show(cur + (dx < 0 ? 1 : -1), dx < 0 ? 1 : -1); tx = null; });
+
+  /* ---------- Estimator ---------- */
+  const seg = $('#seg'), thumb = $('.seg-thumb', seg), segBtns = $$('button', seg), range = $('#guests');
+  const gbp = n => '£' + n.toLocaleString('en-GB');
+  let stay = segBtns.find(b => b.getAttribute('aria-checked') === 'true');
+  const bump = (el, txt) => { if (el.textContent === txt) return; if (reduce) { el.textContent = txt; return; }
+    el.classList.add('bump'); setTimeout(() => { el.textContent = txt; el.classList.remove('bump'); }, 160); };
+  function updateEstimate() {
+    const g = +range.value, price = +stay.dataset.price;
+    range.style.setProperty('--p', ((g - range.min) / (range.max - range.min) * 100) + '%');
+    $('#guests-out').textContent = `${g} guests`;
+    const note = $('#bunk-note');
+    const over = P.extra && g > P.sleeps;
+    note.textContent = over ? P.extra.note : '';
+    bump($('#price'), gbp(price));
+    bump($('#pp'), gbp(Math.round(price / g)));
+    // Dates
+    const nights = +stay.dataset.nights, leave = $('#leave');
+    let dates = '';
+    if (arrive.value) {
+      const a = new Date(arrive.value + 'T12:00:00'), d = new Date(a); d.setDate(d.getDate() + nights);
+      leave.textContent = fmtDate(d); leave.classList.add('set');
+      dates = `${fmtDate(a)} to ${fmtDate(d)} (${nights} nights)`;
+    } else { leave.textContent = 'Pick an arrival date'; leave.classList.remove('set'); }
+    const occ = $$('.occ[aria-pressed="true"]').map(b => b.textContent.toLowerCase());
+    const roomPlan = planText();
+
+    const body = `Hello,\n\nWe're interested in a ${stay.dataset.name.toLowerCase()} at ${P.name} for ${g} guests${over ? P.extra.mail : ''}.\n\n`
+      + `Dates: ${dates || '(please add your preferred dates)'}\n`
+      + (occ.length ? `Occasion: ${occ.join(', ')}\n` : '')
+      + (roomPlan ? `\n${roomPlan}` : '')
+      + `\nThanks,\n`;
+    $('#enquire-mail').href = `mailto:info@duvalepriory.co.uk?subject=${encodeURIComponent(`${P.name} enquiry: ${stay.dataset.name}, ${g} guests${dates ? ', ' + dates.split(' (')[0] : ''}`)}&body=${encodeURIComponent(body)}`;
+
+    const bits = [`${stay.dataset.name.toLowerCase()} for ${g} guests`];
+    if (dates) bits.push(`from ${fmtDate(new Date(arrive.value + 'T12:00:00'))}`);
+    if (occ.length) bits.push(`for ${/^[aeiou]/.test(occ[0]) ? "an" : "a"} ${occ[0]}`);
+    const named = ALL_ROOMS.filter(r => plan[r.n]).length;
+    $('#mail-summary').textContent = `Your email will ask about a ${bits.join(' ')}${named ? `, with your room plan for ${named} bedroom${named > 1 ? 's' : ''}` : ''}.`;
+  }
+  const arrive = $('#arrive');
+  const fmtDate = d => d.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' });
+  arrive.min = new Date().toISOString().slice(0, 10);
+  arrive.addEventListener('input', updateEstimate);
+  $('#occasions').addEventListener('click', e => {
+    const b = e.target.closest('.occ'); if (!b) return;
+    b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true');
+    updateEstimate();
+  });
+  const setStay = b => {
+    stay = b; segBtns.forEach(x => { x.setAttribute('aria-checked', x === b); x.tabIndex = x === b ? 0 : -1; });
+    thumb.style.transform = `translateX(calc(${segBtns.indexOf(b)} * (100% + 4px)))`;
+    updateEstimate();
+  };
+  seg.addEventListener('click', e => { const b = e.target.closest('button'); if (b) setStay(b); });
+  seg.addEventListener('keydown', e => { const k = { ArrowRight: 1, ArrowLeft: -1, ArrowDown: 1, ArrowUp: -1 }[e.key];
+    if (k) { e.preventDefault(); const n = segBtns[(segBtns.indexOf(stay) + k + 3) % 3]; setStay(n); n.focus(); } });
+  range.addEventListener('input', updateEstimate);
+  setStay(stay);
+  estReady = true;
+
+  /* ---------- FAQ ---------- */
+  $('#faq-list').addEventListener('click', e => {
+    const q = e.target.closest('.faq-q'); if (!q) return;
+    q.setAttribute('aria-expanded', q.getAttribute('aria-expanded') !== 'true');
+  });
+
+  /* ---------- Walk through: photos rise over each other as you scroll ---------- */
+  const walk = $('#walk');
+  let walkAPI = null;
+  if (walk && !reduce) {
+    walk.classList.add('is-live');
+    onScroll();
+    const sheets = $$('.walk-sheet', walk);
+    const wImgs = sheets.map(el => $('img', el)), dims = sheets.map(el => $('.walk-dim', el));
+    const items = $$('.walk-item', walk), caps = $$('.walk-cap', walk), dots = $$('.walk-dots i', walk);
+    const pane = $('#walk-pane'), fill = $('#walk-fill');
+    const N = sheets.length;
+    const clamp01 = v => Math.min(1, Math.max(0, v));
+    const gentle = t => t * t * (3 - 2 * t);
+    // How far sheet i has risen into the frame at step s (sheet 0 is always in)
+    const risen = (s, i) => i <= 0 ? 1 : i >= N ? 0 : gentle(clamp01((s - (i - 1) - 0.22) / 0.6));
+    let s = 0, target = 0, arrive = 0, active = -1, raf = 0, last = 0, near = false;
+
+    const measure = () => {
+      const r = walk.getBoundingClientRect(), vh = innerHeight;
+      target = clamp01(-r.top / Math.max(1, r.height - vh)) * (N - 1);
+      arrive = clamp01(1 - r.top / vh);
+    };
+    const setActive = a => {
+      active = a;
+      items.forEach((b, i) => i === a ? b.setAttribute('aria-current', 'step') : b.removeAttribute('aria-current'));
+      caps.forEach((c, i) => { c.classList.toggle('is-on', i === a); c.setAttribute('aria-hidden', i === a ? 'false' : 'true'); });
+      dots.forEach((d, i) => d.classList.toggle('on', i === a));
+    };
+    const paint = () => {
+      pane.style.transform = `scale(${(0.9 + 0.1 * gentle(arrive)).toFixed(4)})`;
+      for (let i = 0; i < N; i++) {
+        const r0 = risen(s, i), r1 = risen(s, i + 1);
+        sheets[i].style.transform = `translate3d(0,${((1 - r0) * 100 - r1 * 14).toFixed(3)}%,0)`;
+        wImgs[i].style.transform = `translate3d(0,${(-(1 - r0) * 68).toFixed(3)}%,0) scale(${(1.1 - 0.1 * r0).toFixed(4)})`;
+        dims[i].style.opacity = (r1 * 0.55).toFixed(3);
+      }
+      if (fill) fill.style.transform = `scaleY(${(s / (N - 1)).toFixed(4)})`;
+      const a = Math.min(N - 1, Math.max(0, Math.floor(s + 0.48)));
+      if (a !== active) setActive(a);
+    };
+    const tick = t => {
+      const dt = last ? Math.min(64, t - last) : 16; last = t;
+      measure();
+      s += (target - s) * (1 - Math.exp(-dt / 90));   // spring-like follow, frame-rate independent
+      if (Math.abs(target - s) < 0.0005) s = target;
+      paint();
+      if (near || s !== target) raf = requestAnimationFrame(tick); else { raf = 0; last = 0; }
+    };
+    const start = () => { if (!raf) { last = 0; raf = requestAnimationFrame(tick); } };
+
+    measure(); s = target; paint();
+    new IntersectionObserver(([e]) => {
+      near = e.isIntersecting;
+      if (near) { wImgs.forEach(img => { img.loading = 'eager'; }); start(); }
+    }, { rootMargin: '100% 0px' }).observe(walk);
+    addEventListener('resize', start, { passive: true });
+
+    // Picking a room scrolls the page to the point where its photo is in place
+    items.forEach(b => b.addEventListener('click', () => {
+      const i = +b.dataset.i;
+      const top = walk.getBoundingClientRect().top + scrollY;
+      scrollTo({ top: Math.round(top + (walk.offsetHeight - innerHeight) * (i / (N - 1))), behavior: 'smooth' });
+    }));
+    walkAPI = { get step() { return s; }, get active() { return active; }, N };
+  }
+
+  /* ---------- Hero slideshow ---------- */
+  const slides = $$('#slides .slide'), hthumbs = $$('.hthumb'), hctrl = $('.hero-ctrl'), hpause = $('#hero-pause');
+  const SLIDE_MS = 6000;
+  hctrl.style.setProperty('--slide-ms', SLIDE_MS + 'ms');
+  let si = 0, stimer = null, userPaused = reduce, holdPaused = false;
+  const ensure = img => {
+    if (img.dataset.src) { img.src = img.dataset.src; img.removeAttribute('data-src'); }
+    return img.decode ? img.decode().catch(() => {}) : Promise.resolve();
+  };
+  const paused = () => userPaused || holdPaused || document.hidden;
+  const schedule = () => {
+    clearTimeout(stimer);
+    hctrl.classList.toggle('paused', paused());
+    if (!paused()) stimer = setTimeout(() => goTo(si + 1), SLIDE_MS);
+  };
+  const goTo = async n => {
+    n = (n + slides.length) % slides.length;
+    const next = slides[n];
+    await ensure(next);
+    slides.forEach((s, k) => { s.classList.toggle('is-active', k === n); if (k !== n) s.classList.remove('hero-img'); });
+    if (!reduce) { next.classList.remove('zoom', 'hero-img'); void next.offsetWidth; next.classList.add('zoom'); }
+    hthumbs.forEach((t, k) => t.setAttribute('aria-current', k === n));
+    si = n; schedule();
+    ensure(slides[(n + 1) % slides.length]);
+  };
+  hthumbs.forEach(t => t.addEventListener('click', () => goTo(+t.dataset.i)));
+  hpause.addEventListener('click', () => {
+    userPaused = !userPaused;
+    hpause.setAttribute('aria-label', userPaused ? 'Play slideshow' : 'Pause slideshow');
+    $('.ico-pause', hpause).classList.toggle('hidden', userPaused);
+    $('.ico-play', hpause).classList.toggle('hidden', !userPaused);
+    schedule();
+  });
+  // Hold while someone is using the controls, and when the tab is hidden
+  hctrl.addEventListener('pointerenter', () => { holdPaused = true; schedule(); });
+  hctrl.addEventListener('pointerleave', () => { holdPaused = false; schedule(); });
+  hctrl.addEventListener('focusin', () => { holdPaused = true; schedule(); });
+  hctrl.addEventListener('focusout', e => { if (!hctrl.contains(e.relatedTarget)) { holdPaused = false; schedule(); } });
+  document.addEventListener('visibilitychange', schedule);
+  if (reduce) { hpause.hidden = true; }
+  ensure(slides[1]);
+  schedule();
+
+  /* ---------- Drag-to-explore panorama ---------- */
+  const pano = $('#pano'), panoImg = $('img', pano), panoHint = $('#pano-hint'), panoPos = $('#pano-pos');
+  let panoTouched = false;
+  const panoDone = () => { if (!panoTouched) { panoTouched = true; panoHint.classList.add('gone'); } };
+  const panoSync = () => {
+    const sw = pano.scrollWidth, cw = pano.clientWidth, sl = pano.scrollLeft;
+    panoPos.style.width = (cw / sw * 100) + '%';
+    panoPos.style.transform = `translateX(${sl / cw * 100}%)`;
+    $('.pano-fade-l').style.opacity = sl > 4 ? 1 : 0;
+    $('.pano-fade-r').style.opacity = sl < sw - cw - 4 ? 1 : 0;
+  };
+  const panoCentre = () => { pano.scrollLeft = (pano.scrollWidth - pano.clientWidth) / 2; panoSync(); };
+  panoImg.complete && panoImg.naturalWidth ? panoCentre() : panoImg.addEventListener('load', panoCentre, { once: true });
+  addEventListener('resize', panoSync);
+  pano.addEventListener('scroll', panoSync, { passive: true });
+
+  let drag = null, glide = 0;
+  pano.addEventListener('pointerdown', e => {
+    panoDone();
+    if (e.pointerType !== 'mouse') return; // touch and pen use native scrolling
+    cancelAnimationFrame(glide);
+    drag = { x: e.clientX, sl: pano.scrollLeft, vx: 0, t: performance.now(), lx: e.clientX };
+    pano.setPointerCapture(e.pointerId); pano.classList.add('dragging');
+  });
+  pano.addEventListener('pointermove', e => {
+    if (!drag) return;
+    const now = performance.now(), dt = Math.max(1, now - drag.t);
+    drag.vx = (e.clientX - drag.lx) / dt; drag.lx = e.clientX; drag.t = now;
+    pano.scrollLeft = drag.sl - (e.clientX - drag.x);
+  });
+  const endDrag = () => {
+    if (!drag) return;
+    let v = drag.vx * 16; drag = null; pano.classList.remove('dragging');
+    if (reduce) return;
+    const step = () => { if (Math.abs(v) < .4) return; pano.scrollLeft -= v; v *= .93; glide = requestAnimationFrame(step); };
+    glide = requestAnimationFrame(step);
+  };
+  pano.addEventListener('pointerup', endDrag);
+  pano.addEventListener('pointercancel', endDrag);
+  pano.addEventListener('wheel', panoDone, { passive: true });
+  pano.addEventListener('touchstart', panoDone, { passive: true });
+  pano.addEventListener('keydown', e => {
+    const d = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (!d) return;
+    e.preventDefault(); panoDone();
+    pano.scrollBy({ left: d * pano.clientWidth * .3, behavior: reduce ? 'auto' : 'smooth' });
+  });
+  // One gentle pan the first time it comes into view, to show it moves
+  new IntersectionObserver((es, o) => {
+    if (!es[0].isIntersecting) return; o.disconnect();
+    if (reduce || panoTouched) return;
+    setTimeout(() => { if (!panoTouched) pano.scrollBy({ left: 160, behavior: 'smooth' }); }, 500);
+    setTimeout(() => { if (!panoTouched) pano.scrollBy({ left: -160, behavior: 'smooth' }); }, 1700);
+  }, { threshold: .6 }).observe(pano);
+
+  /* ---------- Location map ---------- */
+  let map = null; const markers = {};
+  const buildMap = () => {
+    if (map || !window.L) return;
+    map = L.map('map', { scrollWheelZoom: false, zoomControl: true, attributionControl: true });
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' }).addTo(map);
+    const barnIcon = L.divIcon({ className: '', html: '<div class="barn-pin"><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#BFB485" stroke-width="2"><path d="M3 11l9-7 9 7v9H3z M9 20v-6h6v6"/></svg></span></div>', iconSize: [44, 44], iconAnchor: [22, 40], popupAnchor: [0, -38] });
+    const placeIcon = L.divIcon({ className: '', html: '<div class="place-pin"></div>', iconSize: [14, 14], iconAnchor: [7, 7], popupAnchor: [0, -8] });
+    Object.entries(PLACES).forEach(([k, pl]) => {
+      const m = L.marker(pl.ll, { icon: k === 'barn' ? barnIcon : placeIcon, title: pl.name, keyboard: true, zIndexOffset: k === 'barn' ? 1000 : 0 }).addTo(map);
+      m.bindPopup(`<b>${pl.name}</b>${pl.text}`);
+      if (k !== 'barn') m.bindTooltip(pl.name, { permanent: true, direction: k === 'south' ? 'left' : 'right', offset: [k === 'south' ? -10 : 10, 0], className: 'place-label' });
+      m.on('click', () => setPlaceChip(k));
+      markers[k] = m;
+    });
+    map.fitBounds(L.latLngBounds(Object.values(PLACES).map(p => p.ll)), { padding: [40, 40] });
+    map.on('click focus', () => { map.scrollWheelZoom.enable(); $('#map-hint').classList.add('gone'); });
+    map.getContainer().addEventListener('mouseleave', () => map.scrollWheelZoom.disable());
+  };
+  const setPlaceChip = k => $$('#map-places .chip').forEach(c => c.setAttribute('aria-pressed', c.dataset.place === k));
+  $('#map-places').addEventListener('click', e => {
+    const c = e.target.closest('.chip'); if (!c || !map) return;
+    const pl = PLACES[c.dataset.place];
+    setPlaceChip(c.dataset.place);
+    map.flyTo(pl.ll, pl.z, { duration: reduce ? 0 : 1.2 });
+    map.once('moveend', () => markers[c.dataset.place].openPopup());
+  });
+  new IntersectionObserver((es, o) => {
+    if (!es.some(e => e.isIntersecting)) return; o.disconnect();
+    window.L ? buildMap() : addEventListener('load', buildMap, { once: true });
+  }, { rootMargin: '400px' }).observe($('#map'));
+
+  /* ---------- Shareable room plan ---------- */
+  const b64 = {
+    enc: s => btoa(unescape(encodeURIComponent(s))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''),
+    dec: s => decodeURIComponent(escape(atob(s.replace(/-/g, '+').replace(/_/g, '/')))),
+  };
+  const validRooms = new Set(ALL_ROOMS.map(r => String(r.n)));
+  const cleanPlan = o => {
+    const out = {};
+    if (o && typeof o === 'object') for (const [k, v] of Object.entries(o))
+      if (validRooms.has(String(k)) && typeof v === 'string' && v.trim()) out[k] = v.trim().slice(0, 40);
+    return out;
+  };
+  const samePlan = (a, b) => JSON.stringify(Object.entries(a).sort()) === JSON.stringify(Object.entries(b).sort());
+  const planShare = $('#plan-share');
+  const shareURL = () => `${location.origin}${location.pathname}#plan=${b64.enc(JSON.stringify(plan))}`;
+  planShare.addEventListener('click', async () => {
+    const url = shareURL();
+    if (navigator.share && matchMedia('(pointer: coarse)').matches) {
+      try { await navigator.share({ title: `${P.name} room plan`, url }); return; } catch (err) { if (err.name === 'AbortError') return; }
+    }
+    try { await navigator.clipboard.writeText(url); }
+    catch { const t = document.createElement('textarea'); t.value = url; document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); }
+    planShare.textContent = 'Link copied'; planLive.textContent = 'A link to your room plan was copied. Anyone who opens it will see the same names.';
+    setTimeout(() => { planShare.textContent = 'Share plan link'; }, 2000);
+  });
+  const applyPlan = p => { plan = p; renderPanel(sel); syncPlan(); };
+  const clearHash = () => history.replaceState(null, '', location.pathname + location.search);
+  const readShared = () => {
+    const m = location.hash.match(/^#plan=([^&]+)/); if (!m) return;
+    let shared = {};
+    try { shared = cleanPlan(JSON.parse(b64.dec(decodeURIComponent(m[1])))); } catch { shared = {}; }
+    clearHash();
+    if (!Object.keys(shared).length) return;
+    const goToRooms = () => $('#bedrooms').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
+    if (!Object.keys(plan).length || samePlan(plan, shared)) { applyPlan(shared); planLive.textContent = 'Shared room plan loaded.'; setTimeout(goToRooms, 300); return; }
+    const banner = $('#shared-banner'), n = Object.keys(shared).length;
+    $('#shared-detail').textContent = `It names ${n} bedroom${n > 1 ? 's' : ''}, and it's different from the plan saved on this device.`;
+    banner.hidden = false; setTimeout(goToRooms, 300);
+    $('#shared-use').onclick = () => { applyPlan(shared); banner.hidden = true; planLive.textContent = 'Shared room plan loaded.'; };
+    $('#shared-keep').onclick = () => { banner.hidden = true; };
+  };
+  readShared();
+  addEventListener('hashchange', readShared);
+
+  /* ---------- Mobile menu ---------- */
+  const mnav = $('#mnav'), mscrim = $('#mnav-scrim'), mbtn = $('#menu-btn');
+  const mOpen = () => {
+    mnav.classList.add('open'); mscrim.classList.add('open');
+    mnav.setAttribute('aria-hidden', 'false'); mbtn.setAttribute('aria-expanded', 'true');
+    document.body.style.overflow = 'hidden';
+    setTimeout(() => $('.mlink', mnav).focus(), 60);
+  };
+  const mClose = (refocus = true) => {
+    if (!mnav.classList.contains('open')) return;
+    mnav.classList.remove('open'); mscrim.classList.remove('open');
+    mnav.setAttribute('aria-hidden', 'true'); mbtn.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+    if (refocus) mbtn.focus();
+  };
+  mbtn.addEventListener('click', mOpen);
+  $('#menu-close').addEventListener('click', () => mClose());
+  mscrim.addEventListener('click', () => mClose());
+  mnav.addEventListener('click', e => { if (e.target.closest('a')) mClose(false); });
+  mnav.addEventListener('keydown', e => {
+    if (e.key === 'Escape') { e.preventDefault(); mClose(); }
+    if (e.key === 'Tab') {
+      const f = $$('a, button', mnav), first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+  matchMedia('(min-width: 1024px)').addEventListener('change', e => { if (e.matches) mClose(false); });
+
+  /* ---------- Active section in the nav ---------- */
+  const navLinks = $$('.navlink[href^="#"], .mlink[href^="#"]');
+  const markActive = id => navLinks.forEach(a => a.setAttribute('aria-current', a.getAttribute('href') === '#' + id));
+  const secIO = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) markActive(e.target.id); }), { rootMargin: '-45% 0px -50% 0px' });
+  ['top', 'barn', 'bedrooms', 'gallery', 'prices', 'area', 'faq', 'contact'].forEach(id => { const el = document.getElementById(id); if (el) secIO.observe(el); });
+
+  window.__duvale = { selectStair, STAIRS, goTo, get map() { return map; }, shareURL, get walk() { return walkAPI; } };
+})();
+</script>
+</body>
+</html>
