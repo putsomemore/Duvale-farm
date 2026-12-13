@@ -20,14 +20,13 @@ ROOT = Path(__file__).resolve().parent
 DIST = ROOT / 'dist'
 TOOLS = ROOT / '.tools'
 ASSETS = ROOT / 'brand assets'
-PAGES = ['index.html', 'duvale-barn.html', 'orchard-barn.html', 'duvale-priory.html', 'weddings.html', 'small-weddings.html',
-         'company-retreats.html', 'menus.html', 'duvale-updates.html', 'privacy.html']
-CLEAN = {'index.html': '/', 'duvale-barn.html': '/duvale-barn', 'orchard-barn.html': '/orchard-barn',
-         'duvale-priory.html': '/duvale-priory', 'weddings.html': '/weddings', 'small-weddings.html': '/small-weddings',
-         'company-retreats.html': '/company-retreats', 'menus.html': '/menus', 'duvale-updates.html': '/duvale-updates',
-         'privacy.html': '/privacy'}
+# Every .html page in the project folder is part of the site (articles included).
+PAGES = sorted(p.name for p in ROOT.glob('*.html'))
+CLEAN = {p: '/' if p == 'index.html' else '/' + p[:-5] for p in PAGES}
 TW_VERSION = 'v3.4.17'
-MAX_PX, QUALITY, MIN_BYTES = 2000, 72, 250_000
+# sips' numeric quality setting barely shrinks these photos; its "low" preset at 1600px
+# cuts a typical hero photo from ~950 KB to ~270 KB with no visible loss on screen.
+MAX_PX, QUALITY, MIN_BYTES = 1600, 'low', 150_000
 
 
 def tailwind_bin():
@@ -63,8 +62,12 @@ def build_css(src_html):
 
 
 def transform_html(s):
-    # Tailwind CDN + its inline config -> compiled stylesheet
-    s = s.replace('<script src="https://cdn.tailwindcss.com"></script>', '<link rel="stylesheet" href="/assets/site.css">')
+    # Tailwind CDN + its inline config -> compiled stylesheet. The CDN adds its CSS after
+    # the page's own <style>, so utilities like lg:hidden win over page rules; the
+    # stylesheet goes at the end of <head> to keep that same order.
+    if 'cdn.tailwindcss.com' in s:
+        s = s.replace('<script src="https://cdn.tailwindcss.com"></script>\n', '').replace('<script src="https://cdn.tailwindcss.com"></script>', '')
+        s = s.replace('</head>', '<link rel="stylesheet" href="/assets/site.css">\n</head>', 1)
     s = re.sub(r'<script>\s*tailwind\.config = \{.*?\n\}\s*;?\s*</script>\n?', '', s, flags=re.S)
     # Photos live at /img/ on the live site
     s = s.replace('brand%20assets/', '/img/').replace('brand assets/', '/img/')
@@ -79,9 +82,17 @@ def transform_html(s):
 
 
 def used_images(texts):
+    # Match the full path under brand assets/, not just the file name: the same name
+    # appears in several folders (originals, thumbs, 1600px copies).
+    # The place pages also build paths in script from a folder and a file name
+    # ('web/thumb/' + name), so a file counts when both its name and its folder appear.
     blob = urllib.parse.unquote('\n'.join(texts))
     for path in ASSETS.rglob('*'):
-        if path.is_file() and not path.name.startswith('.') and path.name in blob:
+        if not path.is_file() or path.name.startswith('.'):
+            continue
+        rel = path.relative_to(ASSETS).as_posix()
+        folder = rel[:-len(path.name)]
+        if rel in blob or (path.name in blob and f"'{folder}'" in blob):
             yield path
 
 
@@ -89,7 +100,7 @@ def copy_image(src, dst):
     dst.parent.mkdir(parents=True, exist_ok=True)
     shutil.copy2(src, dst)
     if src.suffix.lower() in ('.jpg', '.jpeg') and src.stat().st_size > MIN_BYTES:
-        subprocess.run(['sips', '-Z', str(MAX_PX), '-s', 'formatOptions', str(QUALITY), str(dst)],
+        subprocess.run(['sips', '-Z', str(MAX_PX), '-s', 'format', 'jpeg', '-s', 'formatOptions', str(QUALITY), str(dst)],
                        check=True, capture_output=True)
         if dst.stat().st_size >= src.stat().st_size:
             shutil.copy2(src, dst)

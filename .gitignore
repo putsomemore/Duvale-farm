@@ -8,3 +8,6 @@ temporary screenshots/
 node_modules/
 dist/
 .tools/
+
+# Python
+__pycache__/
