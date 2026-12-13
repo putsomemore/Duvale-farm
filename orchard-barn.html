@@ -5,6 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Barn Accommodation in Devon (Tiverton) | Orchard Barn at Duvale Priory</title>
 <meta name="description" content="Stay at Orchard Barn in Devon near Tiverton. Luxury self-catering barn with sauna, BBQ &amp; catering options. Ideal for family holidays and group stays.">
+<link rel="canonical" href="https://www.duvalepriory.co.uk/orchard-barn">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="Duvale Priory">
+<meta property="og:url" content="https://www.duvalepriory.co.uk/orchard-barn">
+<meta property="og:title" content="Barn Accommodation in Devon (Tiverton) | Orchard Barn at Duvale Priory">
+<meta property="og:description" content="Stay at Orchard Barn in Devon near Tiverton. Luxury self-catering barn with sauna, BBQ &amp; catering options. Ideal for family holidays and group stays.">
+<meta property="og:image" content="https://www.duvalepriory.co.uk/brand%20assets/orchard/1600/image00006.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#26322B">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LodgingBusiness", "name": "Orchard Barn", "url": "https://www.duvalepriory.co.uk/orchard-barn", "description": "Stay at Orchard Barn in Devon near Tiverton. Luxury self-catering barn with sauna, BBQ & catering options. Ideal for family holidays and group stays.", "image": "https://www.duvalepriory.co.uk/brand%20assets/orchard/1600/image00006.jpg", "telephone": "+447790837317", "email": "info@duvalepriory.co.uk", "address": {"@type": "PostalAddress", "streetAddress": "Duvale Barton Priory, Bampton", "addressLocality": "Tiverton", "addressRegion": "Devon", "postalCode": "EX16 9EG", "addressCountry": "GB"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.975255, "longitude": -3.504096}, "containedInPlace": {"@type": "LodgingBusiness", "name": "Duvale Priory", "url": "https://www.duvalepriory.co.uk/"}}</script>
 <link rel="icon" href="brand%20assets/cropped-Duvale-Priory-Favicon-32x32.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -301,6 +312,19 @@ tailwind.config = {
              box-shadow: inset 0 0 0 1px rgba(255,255,255,.18); transition: box-shadow .2s ease, background-color .2s ease; }
   .date-in:hover { background: rgba(255,255,255,.1); }
   .date-in:focus { outline: none; box-shadow: inset 0 0 0 2px #BFB485; }
+  .f-label { font-size: 14px; color: rgba(246,247,243,.75); }
+  .f-area { height: auto; padding: 12px 14px; resize: vertical; min-height: 104px; line-height: 1.6; }
+  .date-in::placeholder { color: rgba(246,247,243,.4); }
+  .date-in[aria-invalid="true"] { box-shadow: inset 0 0 0 2px #E6B8A6; }
+  .f-err { display: block; margin-top: 6px; font-size: 13px; color: #F1CBBE; }
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  .btn[aria-busy="true"] { opacity: .65; pointer-events: none; }
+  .f-sent { margin-top: 32px; border-radius: 20px; padding: 24px; background: rgba(255,255,255,.06); box-shadow: inset 0 0 0 1px rgba(191,180,133,.45); }
+  .f-sent:focus { outline: none; }
+  #est-form[hidden], #enquire-mail[hidden] { display: none; }
+  #est-form:not([hidden]) { animation: formin .5s var(--spring) both; }
+  @keyframes formin { from { opacity: 0; transform: translateY(8px); } }
+  @media (prefers-reduced-motion: reduce) { #est-form:not([hidden]) { animation: none; } }
   .occ { padding: 8px 14px; border-radius: 99px; font-size: 13px; color: rgba(246,247,243,.85); box-shadow: inset 0 0 0 1px rgba(255,255,255,.2); transition: background-color .25s ease, color .25s ease, transform .35s var(--spring); }
   .occ:hover { background: rgba(255,255,255,.08); }
   .occ:active { transform: scale(.95); }
@@ -800,6 +824,20 @@ tailwind.config = {
           <a id="enquire-mail" class="btn btn-gold" href="mailto:info@duvalepriory.co.uk">Email us about these dates</a>
           <a class="btn btn-ghost" href="tel:07790837317">Call 07790 837317</a>
         </div>
+
+        <form id="est-form" class="mt-8 pt-7 border-t border-white/10 grid sm:grid-cols-2 gap-x-4 gap-y-5" hidden novalidate>
+          <p class="sm:col-span-2 text-[15px] text-stone-50/80">We'll send your stay details above along with these.</p>
+          <div><label class="f-label" for="e-name">Name</label><input class="date-in mt-2" id="e-name" autocomplete="name" required></div>
+          <div><label class="f-label" for="e-tel">Phone number</label><input class="date-in mt-2" id="e-tel" type="tel" autocomplete="tel" required></div>
+          <div class="sm:col-span-2"><label class="f-label" for="e-email">Email</label><input class="date-in mt-2" id="e-email" type="email" autocomplete="email" required></div>
+          <div class="sm:col-span-2"><label class="f-label" for="e-msg">Anything else? <span class="text-stone-50/45">(optional)</span></label><textarea class="date-in f-area mt-2" id="e-msg" rows="3" placeholder="Flexible dates, dietary needs, questions about the rooms"></textarea></div>
+          <label class="hp" aria-hidden="true">Leave this box empty <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label>
+          <p class="sm:col-span-2 text-[13px] text-stone-50/60">We'll only use these details to reply to your enquiry. Read our <a class="text-gold-soft underline underline-offset-4 decoration-gold/50 rounded hover:text-stone-50 hover:decoration-stone-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold active:opacity-70" href="privacy.html">privacy notice</a>.</p>
+          <div class="sm:col-span-2 flex flex-wrap items-center gap-4">
+            <button type="submit" class="btn btn-gold" id="e-send">Send enquiry</button>
+            <p id="e-status" class="text-[14px] text-stone-50/75" role="status"></p>
+          </div>
+        </form>
       </div>
     </div>
   </div>
@@ -920,9 +958,11 @@ tailwind.config = {
           <li><a class="flink" href="index.html">Homepage</a></li>
           <li><a class="flink" href="duvale-barn.html">Duvale Barn</a></li>
           <li><a class="flink" href="duvale-priory.html">Duvale Priory</a></li>
-          <li><a class="flink" href="https://www.duvalepriory.co.uk/weddings/">Weddings</a></li>
-          <li><a class="flink" href="https://www.duvalepriory.co.uk/company-retreats/">Company retreats</a></li>
-          <li><a class="flink" href="https://www.duvalepriory.co.uk/menus/">Menus</a></li>
+          <li><a class="flink" href="weddings.html">Weddings</a></li>
+          <li><a class="flink" href="small-weddings.html">Small weddings</a></li>
+          <li><a class="flink" href="company-retreats.html">Company retreats</a></li>
+          <li><a class="flink" href="menus.html">Menus</a></li>
+          <li><a class="flink" href="duvale-updates.html">Duvale updates</a></li>
         </ul>
       </nav>
       </div>
@@ -955,6 +995,7 @@ tailwind.config = {
   <p id="lb-count" class="absolute top-7 left-6 text-stone-50/70 text-[14px]"></p>
 </div>
 
+<script src="js/enquiry.js"></script>
 <script>
 (() => {
   const $ = (s, el = document) => el.querySelector(s);
@@ -1352,13 +1393,16 @@ tailwind.config = {
       + (occ.length ? `Occasion: ${occ.join(', ')}\n` : '')
       + (roomPlan ? `\n${roomPlan}` : '')
       + `\nThanks,\n`;
-    $('#enquire-mail').href = `mailto:info@duvalepriory.co.uk?subject=${encodeURIComponent(`${P.name} enquiry: ${stay.dataset.name}, ${g} guests${dates ? ', ' + dates.split(' (')[0] : ''}`)}&body=${encodeURIComponent(body)}`;
+    const mailSubject = `${P.name} enquiry: ${stay.dataset.name}, ${g} guests${dates ? ', ' + dates.split(' (')[0] : ''}`;
+    const mailLink = $('#enquire-mail');
+    mailLink.href = `mailto:info@duvalepriory.co.uk?subject=${encodeURIComponent(mailSubject)}&body=${encodeURIComponent(body)}`;
+    mailLink.dataset.subject = mailSubject; mailLink.dataset.body = body;
 
     const bits = [`${stay.dataset.name.toLowerCase()} for ${g} guests`];
     if (dates) bits.push(`from ${fmtDate(new Date(arrive.value + 'T12:00:00'))}`);
     if (occ.length) bits.push(`for ${/^[aeiou]/.test(occ[0]) ? "an" : "a"} ${occ[0]}`);
     const named = ALL_ROOMS.filter(r => plan[r.n]).length;
-    $('#mail-summary').textContent = `Your email will ask about a ${bits.join(' ')}${named ? `, with your room plan for ${named} bedroom${named > 1 ? 's' : ''}` : ''}.`;
+    $('#mail-summary').textContent = `Your ${window.DuvaleEnquiry && window.DuvaleEnquiry.ready() ? 'enquiry' : 'email'} will ask about a ${bits.join(' ')}${named ? `, with your room plan for ${named} bedroom${named > 1 ? 's' : ''}` : ''}.`;
   }
   const arrive = $('#arrive');
   const fmtDate = d => d.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' });
@@ -1662,6 +1706,56 @@ tailwind.config = {
   ['top', 'barn', 'bedrooms', 'gallery', 'prices', 'area', 'faq', 'contact'].forEach(id => { const el = document.getElementById(id); if (el) secIO.observe(el); });
 
   window.__duvale = { selectStair, STAIRS, goTo, get map() { return map; }, shareURL, get walk() { return walkAPI; } };
+
+  /* ---------- Enquiry form under the estimator ---------- */
+  (() => {
+    const E = window.DuvaleEnquiry, link = $('#enquire-mail'), form = $('#est-form'), status = $('#e-status'), btn = $('#e-send');
+    if (!E || !E.ready() || !form) return; // no key yet: the button keeps opening the email app
+    link.textContent = 'Enquire about these dates';
+    link.setAttribute('role', 'button'); link.setAttribute('aria-controls', 'est-form'); link.setAttribute('aria-expanded', 'false');
+    link.addEventListener('click', e => {
+      e.preventDefault();
+      const open = form.hidden;
+      form.hidden = !open; link.setAttribute('aria-expanded', String(open));
+      if (open) $('#e-name').focus();
+    });
+    const setErr = (input, msg) => {
+      input.setAttribute('aria-invalid', msg ? 'true' : 'false');
+      let el = input.parentElement.querySelector('.f-err');
+      if (!msg) { if (el) el.remove(); input.removeAttribute('aria-describedby'); return; }
+      if (!el) { el = document.createElement('span'); el.className = 'f-err'; el.id = input.id + '-err'; input.after(el); }
+      el.textContent = msg; input.setAttribute('aria-describedby', el.id);
+    };
+    const checks = {
+      'e-name': v => v.trim() ? '' : 'Enter your name.',
+      'e-tel': v => v.replace(/[^\d]/g, '').length >= 7 ? '' : 'Enter a phone number we can call you on.',
+      'e-email': v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()) ? '' : 'Enter an email address, like name@example.com.',
+    };
+    Object.keys(checks).forEach(id => $('#' + id).addEventListener('blur', e => { if (e.target.value) setErr(e.target, checks[id](e.target.value)); }));
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      let firstBad = null;
+      for (const [id, fn] of Object.entries(checks)) { const el = $('#' + id), msg = fn(el.value); setErr(el, msg); if (msg && !firstBad) firstBad = el; }
+      if (firstBad) { status.textContent = 'Check the highlighted fields.'; firstBad.focus(); return; }
+      const name = $('#e-name').value.trim(), email = $('#e-email').value.trim(), phone = $('#e-tel').value.trim(), extra = $('#e-msg').value.trim();
+      btn.setAttribute('aria-busy', 'true'); btn.textContent = 'Sending…'; status.textContent = '';
+      E.send({
+        subject: link.dataset.subject, name, email, phone,
+        message: link.dataset.body + name + (extra ? `\n\nAlso: ${extra}` : ''),
+      }, form).then(() => {
+        const done = document.createElement('div');
+        done.className = 'f-sent'; done.tabIndex = -1; done.setAttribute('role', 'status');
+        done.innerHTML = '<p class="display text-[24px]"></p><p class="mt-2 text-[15px] text-stone-50/75"></p>';
+        done.children[0].textContent = `Thanks, ${name.split(' ')[0]}. Your enquiry has been sent.`;
+        done.children[1].textContent = `We'll reply to ${email} or call you on ${phone}.`;
+        form.replaceWith(done); link.hidden = true; done.focus();
+      }).catch(err => {
+        btn.removeAttribute('aria-busy'); btn.textContent = 'Send enquiry';
+        status.textContent = err.message;
+      });
+    });
+  })();
+
 })();
 </script>
 </body>

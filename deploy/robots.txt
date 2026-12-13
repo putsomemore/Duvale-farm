@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.duvalepriory.co.uk/sitemap.xml

@@ -1,0 +1,23 @@
+# Netlify / Cloudflare Pages redirects: old WordPress addresses -> new pages.
+# 301 = permanent, so Google moves each page's ranking to the new address.
+
+# Send the bare domain to www so there is one version of every page.
+https://duvalepriory.co.uk/*   https://www.duvalepriory.co.uk/:splat   301!
+
+# Rebuilt pages (old addresses ended in a slash)
+/duvale-barn/      /duvale-barn      301
+/orchard-barn/     /orchard-barn     301
+/duvale-priory/    /duvale-priory    301
+/contact/          /#contact         301
+/index.html        /                 301
+
+/weddings/          /weddings          301
+/small-weddings/    /small-weddings    301
+/company-retreats/  /company-retreats  301
+/menus/             /menus             301
+/duvale-updates/    /duvale-updates    301
+/duvale-updates/page/2/  /duvale-updates  301
+
+# NOT YET REBUILT: the 11 blog posts (/642/ ... /728/) still live only on the
+# WordPress site, and Duvale updates links to them there. Move them before
+# pointing the domain here, or those links will show "page not found".

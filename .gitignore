@@ -6,3 +6,5 @@ temporary screenshots/
 
 # Node
 node_modules/
+dist/
+.tools/
